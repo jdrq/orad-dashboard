@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "actualizado": "2026-11-28T12:15:29-05:00",
-  "fecha_consulta_mef": "2026-11-28",
+  "actualizado": "2026-11-29T07:15:05-05:00",
+  "fecha_consulta_mef": "2026-11-29",
   "archivos": {
     "esperados": 17,
     "validos": 17
@@ -16,23 +16,12 @@
   },
   "calidad": {
     "revisados": 974,
-    "alertas": 1,
-    "avisos": 1,
-    "detalle": [
-      {
-        "id": "C01",
-        "severidad": "alerta",
-        "mensaje": "munis_emergencia.xls · 140201-301232: MUNICIPALIDAD PROVINCIAL DE FERREÑAFE: Compromiso > Certificación"
-      },
-      {
-        "id": "C09",
-        "severidad": "aviso",
-        "mensaje": "El PIM del Pliego cambió -972,371 desde el 2026-11-27 (S/ 762,479,927 → S/ 761,507,556)."
-      }
-    ],
+    "alertas": 0,
+    "avisos": 0,
+    "detalle": [],
     "notas": []
   },
   "origen": "github-actions",
-  "corrida": "30",
-  "commit_datos": "06b610d"
+  "corrida": "31",
+  "commit_datos": "c8164d5"
 }
