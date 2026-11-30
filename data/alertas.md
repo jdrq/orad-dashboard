@@ -1,4 +1,4 @@
-# Alertas de ejecución — consulta MEF 29/11/2026
+# Alertas de ejecución — consulta MEF 30/11/2026
 
 Avance del Pliego 452 (solo proyectos): **70.3%** · 9 alertas (3 de nivel alto).
 
@@ -15,8 +15,8 @@ Puesto entre gobiernos regionales por avance: **19 de 26** (el 30/10/2026: 19).
 
 | Nivel | Ámbito | Detalle |
 |---|---|---|
-| media | 200-857 REGION LAMBAYEQUE-TRANSPORTES | Sin nuevo devengado desde el 22/11/2026; quedan S/ 1,769,655 por devengar. |
-| media | 304-1697 GOB. REG. DPTO. LAMBAYEQUE - GERENCIA REGIONAL DE EDUCACIÓN LAMBAYEQUE | Sin nuevo devengado desde el 22/11/2026; quedan S/ 76,500 por devengar. |
+| media | 200-857 REGION LAMBAYEQUE-TRANSPORTES | Sin nuevo devengado desde el 23/11/2026; quedan S/ 1,769,655 por devengar. |
+| media | 304-1697 GOB. REG. DPTO. LAMBAYEQUE - GERENCIA REGIONAL DE EDUCACIÓN LAMBAYEQUE | Sin nuevo devengado desde el 23/11/2026; quedan S/ 76,500 por devengar. |
 
 ## A4 · Proyectos grandes sin devengado (2)
 

@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "fecha_consulta_mef": "2026-11-29",
+  "fecha_consulta_mef": "2026-11-30",
   "avance_pliego_pct": 70.3,
   "ranking_gores": {
     "actual": {
-      "fecha": "2026-11-29",
+      "fecha": "2026-11-30",
       "puesto": 19,
       "total": 26,
       "avance_pct": 70.3
@@ -51,14 +51,14 @@
       "regla": "A2",
       "nivel": "media",
       "ambito": "200-857 REGION LAMBAYEQUE-TRANSPORTES",
-      "mensaje": "Sin nuevo devengado desde el 22/11/2026; quedan S/ 1,769,655 por devengar.",
+      "mensaje": "Sin nuevo devengado desde el 23/11/2026; quedan S/ 1,769,655 por devengar.",
       "saldo_por_devengar": 1769655
     },
     {
       "regla": "A2",
       "nivel": "media",
       "ambito": "304-1697 GOB. REG. DPTO. LAMBAYEQUE - GERENCIA REGIONAL DE EDUCACIÓN LAMBAYEQUE",
-      "mensaje": "Sin nuevo devengado desde el 22/11/2026; quedan S/ 76,500 por devengar.",
+      "mensaje": "Sin nuevo devengado desde el 23/11/2026; quedan S/ 76,500 por devengar.",
       "saldo_por_devengar": 76500
     },
     {
