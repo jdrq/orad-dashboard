@@ -1,7 +1,7 @@
 {
  "version": 1,
  "anio": 2026,
- "ultimo_mes_cerrado": 10,
+ "ultimo_mes_cerrado": 11,
  "pliego": [
   {
    "mes": 1,
@@ -17,7 +17,7 @@
    "mes": 2,
    "certificacion": 49259485,
    "compromiso_anual": 194962527,
-   "atencion_mensual": 119820141,
+   "atencion_mensual": 119775541,
    "devengado": 68587989,
    "girado": 71415737,
    "pim": null,
@@ -97,14 +97,24 @@
    "mes": 10,
    "certificacion": -22831343,
    "compromiso_anual": 605195,
-   "atencion_mensual": 41203984,
+   "atencion_mensual": 41222984,
    "devengado": 58419548,
    "girado": 57677577,
    "pim": 783649396.0,
    "pim_origen": "consulta del 30/10/2026 (referencial)"
+  },
+  {
+   "mes": 11,
+   "certificacion": 603712,
+   "compromiso_anual": 19055651,
+   "atencion_mensual": 45983299,
+   "devengado": 67000019,
+   "girado": 49802521,
+   "pim": 761507556.0,
+   "pim_origen": "consulta del 30/11/2026 (referencial)"
   }
  ],
- "fecha_consulta": "2026-11-30",
+ "fecha_consulta": "2026-12-01",
  "sede_central": [
   {
    "mes": 1,
@@ -205,6 +215,16 @@
    "girado": 35753367,
    "pim": 471798171.0,
    "pim_origen": "consulta del 30/10/2026 (referencial)"
+  },
+  {
+   "mes": 11,
+   "certificacion": -12346797,
+   "compromiso_anual": 14506231,
+   "atencion_mensual": 34696278,
+   "devengado": 43596724,
+   "girado": 26060893,
+   "pim": 450872331.0,
+   "pim_origen": "consulta del 30/11/2026 (referencial)"
   }
  ]
 }

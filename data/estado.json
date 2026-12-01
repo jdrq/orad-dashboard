@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "actualizado": "2026-11-30T12:14:24-05:00",
-  "fecha_consulta_mef": "2026-11-30",
+  "actualizado": "2026-12-01T07:17:35-05:00",
+  "fecha_consulta_mef": "2026-12-01",
   "archivos": {
     "esperados": 17,
     "validos": 17
@@ -9,19 +9,30 @@
   "anio_activo": 2026,
   "cierre_mensual": {
     "anio": 2026,
-    "ultimo_mes_cerrado": 10,
-    "provisional": false,
-    "revisar_desde": null,
-    "confirmado_el": "2026-11-24"
+    "ultimo_mes_cerrado": 11,
+    "provisional": true,
+    "revisar_desde": "2026-12-04",
+    "confirmado_el": null
   },
   "calidad": {
     "revisados": 974,
-    "alertas": 0,
+    "alertas": 2,
     "avisos": 0,
-    "detalle": [],
+    "detalle": [
+      {
+        "id": "C01",
+        "severidad": "alerta",
+        "mensaje": "munis_emergencia.xls · 140106-301217: MUNICIPALIDAD DISTRITAL DE LA VICTORIA: Compromiso > Certificación"
+      },
+      {
+        "id": "C01",
+        "severidad": "alerta",
+        "mensaje": "munis_emergencia.xls · 140116-301227: MUNICIPALIDAD DISTRITAL DE CAYALTI: Compromiso > Certificación"
+      }
+    ],
     "notas": []
   },
   "origen": "github-actions",
-  "corrida": "34",
-  "commit_datos": "86c6ce7"
+  "corrida": "35",
+  "commit_datos": "14842b4"
 }

@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "fecha_consulta_mef": "2026-11-30",
-  "avance_pliego_pct": 70.3,
+  "fecha_consulta_mef": "2026-12-01",
+  "avance_pliego_pct": 71.0,
   "ranking_gores": {
     "actual": {
-      "fecha": "2026-11-30",
+      "fecha": "2026-12-01",
       "puesto": 19,
       "total": 26,
-      "avance_pct": 70.3
+      "avance_pct": 71.0
     },
     "anterior": {
       "fecha": "2026-10-30",
@@ -16,14 +16,14 @@
       "avance_pct": 60.0
     }
   },
-  "total": 9,
+  "total": 10,
   "altas": 3,
   "alertas": [
     {
       "regla": "A1",
       "nivel": "alta",
       "ambito": "304-1697 GOB. REG. DPTO. LAMBAYEQUE - GERENCIA REGIONAL DE EDUCACIÓN LAMBAYEQUE",
-      "mensaje": "Avance 52.2%, 18.1 puntos por debajo del Pliego (70.3%).",
+      "mensaje": "Avance 52.2%, 18.8 puntos por debajo del Pliego (71.0%).",
       "saldo_por_devengar": 76500
     },
     {
@@ -43,22 +43,29 @@
     {
       "regla": "A1",
       "nivel": "media",
+      "ambito": "402-1002 REGION LAMBAYEQUE-HOSPITAL BELEN - LAMBAYEQUE",
+      "mensaje": "Avance 65.8%, 5.2 puntos por debajo del Pliego (71.0%).",
+      "saldo_por_devengar": 3336496
+    },
+    {
+      "regla": "A1",
+      "nivel": "media",
       "ambito": "200-857 REGION LAMBAYEQUE-TRANSPORTES",
-      "mensaje": "Avance 61.7%, 8.6 puntos por debajo del Pliego (70.3%).",
+      "mensaje": "Avance 61.7%, 9.3 puntos por debajo del Pliego (71.0%).",
       "saldo_por_devengar": 1769655
     },
     {
       "regla": "A2",
       "nivel": "media",
       "ambito": "200-857 REGION LAMBAYEQUE-TRANSPORTES",
-      "mensaje": "Sin nuevo devengado desde el 23/11/2026; quedan S/ 1,769,655 por devengar.",
+      "mensaje": "Sin nuevo devengado desde el 24/11/2026; quedan S/ 1,769,655 por devengar.",
       "saldo_por_devengar": 1769655
     },
     {
       "regla": "A2",
       "nivel": "media",
       "ambito": "304-1697 GOB. REG. DPTO. LAMBAYEQUE - GERENCIA REGIONAL DE EDUCACIÓN LAMBAYEQUE",
-      "mensaje": "Sin nuevo devengado desde el 23/11/2026; quedan S/ 76,500 por devengar.",
+      "mensaje": "Sin nuevo devengado desde el 24/11/2026; quedan S/ 76,500 por devengar.",
       "saldo_por_devengar": 76500
     },
     {

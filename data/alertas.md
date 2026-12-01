@@ -1,22 +1,23 @@
-# Alertas de ejecución — consulta MEF 30/11/2026
+# Alertas de ejecución — consulta MEF 01/12/2026
 
-Avance del Pliego 452 (solo proyectos): **70.3%** · 9 alertas (3 de nivel alto).
+Avance del Pliego 452 (solo proyectos): **71.0%** · 10 alertas (3 de nivel alto).
 
 Puesto entre gobiernos regionales por avance: **19 de 26** (el 30/10/2026: 19).
 
-## A1 · Unidades ejecutoras por debajo del avance del Pliego (2)
+## A1 · Unidades ejecutoras por debajo del avance del Pliego (3)
 
 | Nivel | Ámbito | Detalle |
 |---|---|---|
-| alta | 304-1697 GOB. REG. DPTO. LAMBAYEQUE - GERENCIA REGIONAL DE EDUCACIÓN LAMBAYEQUE | Avance 52.2%, 18.1 puntos por debajo del Pliego (70.3%). |
-| media | 200-857 REGION LAMBAYEQUE-TRANSPORTES | Avance 61.7%, 8.6 puntos por debajo del Pliego (70.3%). |
+| alta | 304-1697 GOB. REG. DPTO. LAMBAYEQUE - GERENCIA REGIONAL DE EDUCACIÓN LAMBAYEQUE | Avance 52.2%, 18.8 puntos por debajo del Pliego (71.0%). |
+| media | 402-1002 REGION LAMBAYEQUE-HOSPITAL BELEN - LAMBAYEQUE | Avance 65.8%, 5.2 puntos por debajo del Pliego (71.0%). |
+| media | 200-857 REGION LAMBAYEQUE-TRANSPORTES | Avance 61.7%, 9.3 puntos por debajo del Pliego (71.0%). |
 
 ## A2 · Unidades ejecutoras sin nuevo devengado (2)
 
 | Nivel | Ámbito | Detalle |
 |---|---|---|
-| media | 200-857 REGION LAMBAYEQUE-TRANSPORTES | Sin nuevo devengado desde el 23/11/2026; quedan S/ 1,769,655 por devengar. |
-| media | 304-1697 GOB. REG. DPTO. LAMBAYEQUE - GERENCIA REGIONAL DE EDUCACIÓN LAMBAYEQUE | Sin nuevo devengado desde el 23/11/2026; quedan S/ 76,500 por devengar. |
+| media | 200-857 REGION LAMBAYEQUE-TRANSPORTES | Sin nuevo devengado desde el 24/11/2026; quedan S/ 1,769,655 por devengar. |
+| media | 304-1697 GOB. REG. DPTO. LAMBAYEQUE - GERENCIA REGIONAL DE EDUCACIÓN LAMBAYEQUE | Sin nuevo devengado desde el 24/11/2026; quedan S/ 76,500 por devengar. |
 
 ## A4 · Proyectos grandes sin devengado (2)
 
