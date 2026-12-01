@@ -3,17 +3,17 @@
    Lo leen los Bloques 2D, 6D y 9 de index.html. */
 window.MENSUAL_ACTUAL = {
   "anio": 2026,
-  "generado": "2026-11-24",
+  "generado": "2026-12-01",
   "fuente": {
     "pliego": "xls/gore_devengado_mes.xls",
     "sede_central": "xls/sede_devengado_mes.xls",
-    "fecha_consulta": "2026-11-24"
+    "fecha_consulta": "2026-12-01"
   },
-  "ultimo_mes_cerrado": 10,
+  "ultimo_mes_cerrado": 11,
   "estado": {
-    "provisional": false,
-    "revisar_desde": null,
-    "confirmado_el": "2026-11-24"
+    "provisional": true,
+    "revisar_desde": "2026-12-04",
+    "confirmado_el": null
   },
   "pliego": {
     "mensual": [
@@ -27,11 +27,11 @@ window.MENSUAL_ACTUAL = {
       53721601,
       44210646,
       58419548,
-      null,
+      67000019,
       null
     ],
-    "totalizador_mef": 513868493,
-    "diferencia_cuadre": 2
+    "totalizador_mef": 540679060,
+    "diferencia_cuadre": 1
   },
   "sede_central": {
     "mensual": [
@@ -45,10 +45,10 @@ window.MENSUAL_ACTUAL = {
       19437523,
       21440279,
       35632237,
-      null,
+      43596724,
       null
     ],
-    "totalizador_mef": 295638254,
+    "totalizador_mef": 309423973,
     "diferencia_cuadre": 0
   },
   "cambios": []
