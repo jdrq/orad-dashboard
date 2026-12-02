@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "actualizado": "2026-12-01T12:14:36-05:00",
-  "fecha_consulta_mef": "2026-12-01",
+  "actualizado": "2026-12-02T07:16:31-05:00",
+  "fecha_consulta_mef": "2026-12-02",
   "archivos": {
     "esperados": 17,
     "validos": 17
@@ -33,6 +33,6 @@
     "notas": []
   },
   "origen": "github-actions",
-  "corrida": "36",
-  "commit_datos": "3a10843"
+  "corrida": "37",
+  "commit_datos": "9e993a8"
 }
