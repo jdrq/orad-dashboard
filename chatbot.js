@@ -203,7 +203,7 @@
       burbuja(t, "u");
       cargar().then(function () {
         var r; try { r = responder(t); } catch (e) { r = { t: "Ocurrió un error al leer los datos. Intenta con otra pregunta." }; }
-        burbuja(r.t, "b"); if (r.chips) chips(r.chips);
+        burbuja(r.t, "b"); chips(r.chips || CHIPS);
       });
     }
     function abrir(v) {
