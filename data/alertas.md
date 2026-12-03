@@ -1,21 +1,21 @@
-# Alertas de ejecución — consulta MEF 02/12/2026
+# Alertas de ejecución — consulta MEF 03/12/2026
 
-Avance del Pliego 452 (solo proyectos): **71.1%** · 8 alertas (3 de nivel alto).
+Avance del Pliego 452 (solo proyectos): **71.2%** · 8 alertas (3 de nivel alto).
 
-Puesto entre gobiernos regionales por avance: **19 de 26** (el 02/11/2026: 20).
+Puesto entre gobiernos regionales por avance: **18 de 26** (el 03/11/2026: 19).
 
 ## A1 · Unidades ejecutoras por debajo del avance del Pliego (2)
 
 | Nivel | Ámbito | Detalle |
 |---|---|---|
-| alta | 304-1697 GOB. REG. DPTO. LAMBAYEQUE - GERENCIA REGIONAL DE EDUCACIÓN LAMBAYEQUE | Avance 52.2%, 18.9 puntos por debajo del Pliego (71.1%). |
-| media | 402-1002 REGION LAMBAYEQUE-HOSPITAL BELEN - LAMBAYEQUE | Avance 65.8%, 5.3 puntos por debajo del Pliego (71.1%). |
+| alta | 304-1697 GOB. REG. DPTO. LAMBAYEQUE - GERENCIA REGIONAL DE EDUCACIÓN LAMBAYEQUE | Avance 52.2%, 19.0 puntos por debajo del Pliego (71.2%). |
+| media | 402-1002 REGION LAMBAYEQUE-HOSPITAL BELEN - LAMBAYEQUE | Avance 65.8%, 5.4 puntos por debajo del Pliego (71.2%). |
 
 ## A2 · Unidades ejecutoras sin nuevo devengado (1)
 
 | Nivel | Ámbito | Detalle |
 |---|---|---|
-| media | 304-1697 GOB. REG. DPTO. LAMBAYEQUE - GERENCIA REGIONAL DE EDUCACIÓN LAMBAYEQUE | Sin nuevo devengado desde el 25/11/2026; quedan S/ 76,500 por devengar. |
+| media | 304-1697 GOB. REG. DPTO. LAMBAYEQUE - GERENCIA REGIONAL DE EDUCACIÓN LAMBAYEQUE | Sin nuevo devengado desde el 26/11/2026; quedan S/ 76,500 por devengar. |
 
 ## A4 · Proyectos grandes sin devengado (2)
 
@@ -28,8 +28,8 @@ Puesto entre gobiernos regionales por avance: **19 de 26** (el 02/11/2026: 20).
 
 | Nivel | Ámbito | Detalle |
 |---|---|---|
-| media | 2578422 MEJORAMIENTO DEL SERVICIO DE EDUCACION SUPERIOR ARTISTICA EN ERNESTO LOPEZ MINDREAU DISTRITO DE CHICLAYO DE LA PROVINCIA DE CHICLAYO DEL DEPARTAMENTO DE LAMBAYEQUE | Avance 46.7% y sin nuevo devengado desde el 02/11/2026. |
-| media | 2358882 MEJORAMIENTO DEL SERVICIO EDUCATIVO EN LA I.E FEDERICO VILLARREAL DISTRITO DE CHICLAYO - PROVINCIA DE CHICLAYO - DEPARTAMENTO DE LAMBAYEQUE | Avance 11.4% y sin nuevo devengado desde el 02/11/2026. |
-| media | 2676344 MEJORAMIENTO DEL SERVICIO DE TRANSITABILIDAD VIAL INTERURBANA EN LA-103 EMP. PE-1NJ (ILLIMO) -LA ZARANDA -TAMBO REAL -BATAN GRANDE -PAPAYO -MOCHUMI VIEJO -LAQUIPAMPA - MOYAN RIOPAMPA -UYURPAMPA -DV. KONGACHA -MAMAJPAMPA-CAÑARIS -PANDACHI -HUACAPAMPA (L.D. CAJAMARC, DISTRITO DE CAÑARIS DISTRITOS DE PITIPO, INCAHUASI DE LA PROVINCIA DE FERREÑAFE DEL DEPARTAMENTO DE LAMBAYEQUE | Avance 5.6% y sin nuevo devengado desde el 02/11/2026. |
+| media | 2578422 MEJORAMIENTO DEL SERVICIO DE EDUCACION SUPERIOR ARTISTICA EN ERNESTO LOPEZ MINDREAU DISTRITO DE CHICLAYO DE LA PROVINCIA DE CHICLAYO DEL DEPARTAMENTO DE LAMBAYEQUE | Avance 46.7% y sin nuevo devengado desde el 03/11/2026. |
+| media | 2358882 MEJORAMIENTO DEL SERVICIO EDUCATIVO EN LA I.E FEDERICO VILLARREAL DISTRITO DE CHICLAYO - PROVINCIA DE CHICLAYO - DEPARTAMENTO DE LAMBAYEQUE | Avance 11.4% y sin nuevo devengado desde el 03/11/2026. |
+| media | 2676344 MEJORAMIENTO DEL SERVICIO DE TRANSITABILIDAD VIAL INTERURBANA EN LA-103 EMP. PE-1NJ (ILLIMO) -LA ZARANDA -TAMBO REAL -BATAN GRANDE -PAPAYO -MOCHUMI VIEJO -LAQUIPAMPA - MOYAN RIOPAMPA -UYURPAMPA -DV. KONGACHA -MAMAJPAMPA-CAÑARIS -PANDACHI -HUACAPAMPA (L.D. CAJAMARC, DISTRITO DE CAÑARIS DISTRITOS DE PITIPO, INCAHUASI DE LA PROVINCIA DE FERREÑAFE DEL DEPARTAMENTO DE LAMBAYEQUE | Avance 5.6% y sin nuevo devengado desde el 03/11/2026. |
 
 _Umbrales propuestos, pendientes de validar con la jefatura (ver scripts/alertas.py)._

@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "actualizado": "2026-12-02T12:15:16-05:00",
-  "fecha_consulta_mef": "2026-12-02",
+  "actualizado": "2026-12-03T07:18:13-05:00",
+  "fecha_consulta_mef": "2026-12-03",
   "archivos": {
     "esperados": 17,
     "validos": 17
@@ -16,23 +16,33 @@
   },
   "calidad": {
     "revisados": 974,
-    "alertas": 2,
+    "alertas": 4,
     "avisos": 0,
     "detalle": [
       {
         "id": "C01",
         "severidad": "alerta",
-        "mensaje": "munis_emergencia.xls · 140106-301217: MUNICIPALIDAD DISTRITAL DE LA VICTORIA: Compromiso > Certificación"
+        "mensaje": "munis_emergencia.xls · 140103-301214: MUNICIPALIDAD DISTRITAL DE ETEN: Compromiso > Certificación"
+      },
+      {
+        "id": "C01",
+        "severidad": "alerta",
+        "mensaje": "munis_emergencia.xls · 140111-301222: MUNICIPALIDAD DISTRITAL DE PICSI: Compromiso > Certificación"
       },
       {
         "id": "C01",
         "severidad": "alerta",
         "mensaje": "munis_emergencia.xls · 140116-301227: MUNICIPALIDAD DISTRITAL DE CAYALTI: Compromiso > Certificación"
+      },
+      {
+        "id": "C01",
+        "severidad": "alerta",
+        "mensaje": "munis_emergencia.xls · 140304-301241: MUNICIPALIDAD DISTRITAL DE JAYANCA: Compromiso > Certificación"
       }
     ],
     "notas": []
   },
   "origen": "github-actions",
-  "corrida": "38",
-  "commit_datos": "b127970"
+  "corrida": "39",
+  "commit_datos": "594e6e2"
 }
