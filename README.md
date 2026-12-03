@@ -56,6 +56,7 @@ GitHub Pages publica → dashboard + asistente + banner de estado
 - **Manual de operación (1 página):** [`docs/MANUAL_OPERATIVO.md`](docs/MANUAL_OPERATIVO.md)
 - **Pruebas:** `pip install -r requirements-dev.txt` y luego `python -m pytest` (corren solas en cada Pull Request con `.github/workflows/pruebas.yml`).
 - **Dependencias fijadas:** `requirements.txt` (nube), `requirements-reporte.txt` (reporte Word en la PC), `requirements-dev.txt` (pruebas).
+- **Informe quincenal en formato GORE + correo automático:** [`docs/CORREO_REPORTE.md`](docs/CORREO_REPORTE.md) (`scripts/reporte_oficio.py`, `scripts/enviar_reporte.py`, workflow `reporte-quincenal.yml`). Por defecto no envía nada.
 - **Disparador externo:** el token de cron-job.org vence el **22/02/2027**; renovarlo antes.
 - `scripts/convertir_semestral.py` está **obsoleto** (se niega a correr sin `--forzar`): ver su encabezado.
 

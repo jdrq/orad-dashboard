@@ -30,7 +30,7 @@
 | Inicio de mes | Cierre automático del mes anterior (queda **provisional** 3 días hábiles) | Automático |
 | ~3 días hábiles después | Se confirma el cierre (el MEF puede reclasificar montos) | Automático |
 | **Enero** | El cierre de diciembre **no** es automático y hay que subir el año en `data/config.js` (de 2026 a 2027) solo **después** de confirmar diciembre (≈ 8 de enero) | Manual, con lista de verificación |
-| Cada quincena | Informe Word para la jefatura | `generar_reporte.bat` (ver README) |
+| Días 1 y 16 | Informe quincenal en formato GORE (borrador Word). Se puede enviar solo por correo si está activado | Automático o `generar_reporte.bat`; ver `docs/CORREO_REPORTE.md` |
 | Antes del 22/02/2027 | Renovar token de cron-job.org | Manual |
 
 ## 5. Qué significan las alertas de ejecución (`data/alertas.md`)

@@ -1,4 +1,4 @@
 # Solo para generar el reporte quincenal en la PC (generar_reporte.bat / reporte_quincenal.py).
--r requirements.txt
+beautifulsoup4==4.15.0
 python-docx==1.2.0
 matplotlib==3.11.2
