@@ -9,17 +9,22 @@
 # "Atentamente;" y bloque de firma, paginación n/N) y lo llena con los datos de la serie diaria.
 #
 # Genera DOS archivos Word editables en reportes/ (carpeta que NO se sube a Git):
-#   1. el documento narrativo (2-3 páginas)             oficio_quincenal_<desde>_a_<hasta>.docx
-#   2. el informe técnico con tablas y gráfico (anexo)  informe_quincenal_<desde>_a_<hasta>.docx
+#   1. el informe narrativo (2-3 páginas)               informe_<tipo>_<periodo>.docx
+#   2. el anexo técnico con tablas y gráfico            anexo_tecnico_<tipo>_<periodo>.docx
 #      (es el que ya producía scripts/reporte_quincenal.py)
 #
 # IMPORTANTE: es un BORRADOR. No lleva firma digital ni número oficial: el número lo asigna el
 # sistema de trámite documentario y la firma la pone la persona responsable.
 #
-# USO (desde la raíz del repo):
-#   python scripts/reporte_oficio.py                        última quincena completa
-#   python scripts/reporte_oficio.py --quincena 2026-11-2
-#   python scripts/reporte_oficio.py --sin-anexo            solo el documento narrativo
+# DOS informes al mes:
+#   quincenal  datos del 1 al 15 del mes       (se prepara el día 16)
+#   mensual    datos del 1 al último día       (se prepara el día 1 del mes siguiente)
+#
+# USO (desde la raíz del repo, o con generar_reporte.bat):
+#   python scripts/reporte_oficio.py                        el último periodo completo (según la fecha de hoy)
+#   python scripts/reporte_oficio.py --mensual 2026-11      todo noviembre (1 al 30)
+#   python scripts/reporte_oficio.py --quincena 2026-11     1ra quincena de noviembre (1 al 15)
+#   python scripts/reporte_oficio.py --mensual 2026-11 --sin-anexo   solo el documento narrativo
 #
 # DATOS DEL DOCUMENTO (de menor a mayor prioridad):
 #   valores por defecto  <  reportes/datos_firma.json  <  variables de entorno ORAD_*
@@ -34,7 +39,7 @@ import calendar
 import json
 import os
 import sys
-from datetime import date, datetime
+from datetime import date, datetime, timedelta
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -42,7 +47,7 @@ import alertas as al                       # noqa: E402
 import reporte_quincenal as rq             # noqa: E402
 from reporte_quincenal import (            # noqa: E402
     Cm, Pt, WD_ALIGN_PARAGRAPH, OxmlElement, qn, MESES, PERU, RAIZ, SALIDA,
-    avance, corto, f_fecha, indice, n, ultima_quincena_completa, rango_quincena)
+    avance, corto, f_fecha, indice, n)
 
 ESCUDO = RAIZ / "img" / "escudo.png"
 
@@ -131,8 +136,18 @@ def cifras_periodo(desde, hasta, carpeta=al.SERIE):
     rubro = [f for f in leer("fact_rubro_diario") if f["fecha"] == cierre and f["ambito"] == "PLIEGO"]
     funcion = [f for f in leer("fact_funcion_diario") if f["fecha"] == cierre]
     a1 = al.calcular(carpeta, hasta=cierre)
+    provisional = None
+    try:
+        import generar_mensual as gm
+        previo = gm.cargar_previo(str(RAIZ / "data" / "mensual-actual.js")) or {}
+        est = previo.get("estado") or {}
+        if corte_mes and previo.get("anio") == hasta.year and previo.get("ultimo_mes_cerrado") == corte_mes and est.get("provisional"):
+            provisional = est.get("revisar_desde")
+    except Exception:
+        pass
     return {"desde": desde, "hasta": hasta, "base": base, "cierre": cierre, "p0": p0, "p1": p1,
-            "ue": ue, "rubro": rubro, "funcion": funcion, "alertas": a1, "corte_mes": corte_mes}
+            "ue": ue, "rubro": rubro, "funcion": funcion, "alertas": a1, "corte_mes": corte_mes,
+            "cierres": cierres, "provisional_desde": provisional, "tipo": tipo_periodo(desde, hasta)}
 
 
 def _saldos(f):
@@ -160,7 +175,7 @@ def redactar(c, datos):
         f"Es grato dirigirme a Usted para saludarlo cordialmente y, en atención a los documentos de la referencia, "
         f"comunicar que se ha efectuado el seguimiento a la ejecución presupuestal de las inversiones del Pliego 452 "
         f"Gobierno Regional del Departamento de Lambayeque, con información de Consulta Amigable del MEF (Ejecución del "
-        f"Gasto, solo proyectos) al {fecha_larga(cierre)}, correspondiente al periodo {periodo_texto(c)}.")
+        f"Gasto, solo proyectos) al {fecha_larga(cierre)}, correspondiente {nombre_periodo(c)}.")
 
     restante = (f"quedando únicamente {meses_restantes} {'mes' if meses_restantes == 1 else 'meses'} para ejecutar"
                 if meses_restantes else "al cierre del año fiscal, por ejecutar")
@@ -177,9 +192,27 @@ def redactar(c, datos):
     puesto = c["alertas"]["ranking_gores"]["actual"]
     frase_puesto = (f" Por nivel de avance, el Gobierno Regional ocupa el puesto {puesto['puesto']} de "
                     f"{puesto['total']} gobiernos regionales." if puesto else "")
-    cuerpo.append(
-        f"En el periodo se devengaron {soles(dev_q)}, y el PIM registró {cambio_pim}; el avance pasó de "
-        f"{porc(avance(p0))} a {porc(av)}.{frase_puesto}")
+    if c["tipo"] == "mensual":
+        mes = c["hasta"].month
+        comparacion = ""
+        cierres = c.get("cierres") or {}
+        por_mes = {d["mes"]: d["devengado"] for d in cierres.get("pliego", [])}
+        if mes in por_mes and (mes - 1) in por_mes and por_mes[mes - 1]:
+            ant, act = por_mes[mes - 1], por_mes[mes]
+            var = (act - ant) / ant * 100
+            comparacion = (f" Este monto es {'mayor' if act >= ant else 'menor'} en {soles(abs(act - ant))} ({abs(var):.1f} %) "
+                           f"que el devengado de {MESES[mes - 2]} ({soles(ant)}).")
+        cuerpo.append(
+            f"En el mes de {MESES[mes - 1]} se devengaron {soles(dev_q)}.{comparacion} El PIM registró {cambio_pim} en el mes, "
+            f"y el avance pasó de {porc(avance(p0))} al cierre del mes anterior a {porc(av)}.{frase_puesto}")
+    else:
+        cuerpo.append(
+            f"En la quincena se devengaron {soles(dev_q)}, y el PIM registró {cambio_pim}; el avance pasó de "
+            f"{porc(avance(p0))} a {porc(av)}.{frase_puesto}")
+    if c.get("provisional_desde"):
+        cuerpo.append(
+            f"Cabe precisar que las cifras del cierre de {MESES[c['hasta'].month - 1]} son provisionales hasta su confirmación "
+            f"(revisión desde el {f_fecha(c['provisional_desde'])}), pues el MEF puede reclasificar registros de un mes ya cerrado.")
 
     ues = [f for f in c["ue"] if n(f, "pim") > 0]
     mayores = sorted(ues, key=lambda f: -(n(f, "pim") - n(f, "devengado")))[:3]
@@ -238,6 +271,45 @@ def redactar(c, datos):
         cuerpo.append("Se recuerda que los saldos presupuestales no devengados al 31 de diciembre no pueden ejecutarse "
                       "en el siguiente año fiscal, por lo que se requiere priorizar su atención.")
     return cuerpo
+
+
+def tipo_periodo(desde, hasta):
+    """'quincenal' (1 al 15), 'mensual' (1 al último día del mes) o 'libre'."""
+    if (desde.year, desde.month) == (hasta.year, hasta.month) and desde.day == 1:
+        if hasta.day == 15:
+            return "quincenal"
+        if hasta.day == calendar.monthrange(hasta.year, hasta.month)[1]:
+            return "mensual"
+    return "libre"
+
+
+def ultimo_periodo(hoy):
+    """Último periodo completo: del día 16 en adelante, la 1ra quincena del mes; antes, el mes anterior completo."""
+    if hoy.day >= 16:
+        return date(hoy.year, hoy.month, 1), date(hoy.year, hoy.month, 15)
+    fin = hoy.replace(day=1) - timedelta(days=1)
+    return fin.replace(day=1), fin
+
+
+def rango_mes(texto):
+    a, m = (int(x) for x in texto.split("-"))
+    return date(a, m, 1), date(a, m, calendar.monthrange(a, m)[1])
+
+
+def rango_primera_quincena(texto):
+    a, m = (int(x) for x in texto.split("-")[:2])
+    return date(a, m, 1), date(a, m, 15)
+
+
+def nombre_periodo(c):
+    """Cómo se nombra el periodo tras 'correspondiente' (incluye la preposición)."""
+    d, h = c["desde"], c["hasta"]
+    t = tipo_periodo(d, h)
+    if t == "quincenal":
+        return f"a la primera quincena de {MESES[h.month - 1]} de {h.year} (del 1 al 15)"
+    if t == "mensual":
+        return f"al mes de {MESES[h.month - 1]} de {h.year} (del 1 al {h.day})"
+    return f"al periodo {periodo_texto(c)}"
 
 
 def periodo_texto(c):
@@ -318,9 +390,10 @@ def construir_documento(c, datos, hoy=None, mencionar_anexo=True):
         p.add_run(valor)
         return p
 
-    campo("ASUNTO", f"SEGUIMIENTO DE LA EJECUCIÓN DE INVERSIONES DEL PLIEGO 452 AL {fecha_larga(date.fromisoformat(c['cierre'])).upper()} "
-                    f"(QUINCENA {periodo_texto(c).upper()})")
-    refs = datos["referencias"] + ([f"Informe técnico de seguimiento quincenal ({periodo_texto(c)}), adjunto."] if mencionar_anexo else [])
+    adjetivo = {"quincenal": "QUINCENAL ", "mensual": "MENSUAL "}.get(c["tipo"], "")
+    campo("ASUNTO", f"SEGUIMIENTO {adjetivo}DE LA EJECUCIÓN DE INVERSIONES DEL PLIEGO 452 AL {fecha_larga(date.fromisoformat(c['cierre'])).upper()} "
+                    f"({periodo_texto(c).upper()})")
+    refs = datos["referencias"] + ([f"Anexo técnico del seguimiento {c['tipo'] if c['tipo'] != 'libre' else ''} ({periodo_texto(c)}), adjunto.".replace("  ", " ")] if mencionar_anexo else [])
     for i, ref in enumerate(refs):
         campo("REFERENCIA" if i == 0 else "", f"{'abcdefgh'[i]}. {ref}")
     doc.add_paragraph().paragraph_format.space_after = Pt(2)
@@ -329,7 +402,7 @@ def construir_documento(c, datos, hoy=None, mencionar_anexo=True):
         p = doc.add_paragraph(texto)
         p.alignment = WD_ALIGN_PARAGRAPH.JUSTIFY
         p.paragraph_format.space_after = Pt(8)
-    cierre = ("Finalmente, se remite adjunto el informe técnico con el detalle por unidad ejecutora, fuente, función, proyectos y alertas. "
+    cierre = ("Finalmente, se remite adjunto el anexo técnico con el detalle por unidad ejecutora, fuente, función, proyectos y alertas. "
               if mencionar_anexo else "")
     p = doc.add_paragraph(cierre + "Sin otro particular, es propicia la oportunidad para expresarle mi consideración y estima.")
     p.alignment = WD_ALIGN_PARAGRAPH.JUSTIFY
@@ -348,11 +421,12 @@ def generar(desde, hasta, datos=None, carpeta=al.SERIE, salida=None, con_anexo=T
     doc = construir_documento(c, datos, mencionar_anexo=con_anexo)
     salida = Path(salida) if salida else SALIDA
     salida.mkdir(parents=True, exist_ok=True)
-    destino = salida / f"oficio_quincenal_{desde.isoformat()}_a_{hasta.isoformat()}.docx"
+    sufijo = f"{c['tipo']}_{desde.isoformat()}_a_{hasta.isoformat()}"
+    destino = salida / f"informe_{sufijo}.docx"
     doc.save(destino)
     rutas = [destino]
     if con_anexo:
-        anexo, *_ = rq.generar(desde, hasta, carpeta, salida=salida / f"informe_quincenal_{desde.isoformat()}_a_{hasta.isoformat()}.docx")
+        anexo, *_ = rq.generar(desde, hasta, carpeta, salida=salida / f"anexo_tecnico_{sufijo}.docx")
         rutas.append(anexo)
     return rutas, c
 
@@ -362,16 +436,25 @@ def main():
         sys.stdout.reconfigure(encoding="utf-8")
     except Exception:
         pass
-    ap = argparse.ArgumentParser(description="Informe quincenal en el formato de documento del GORE.")
-    ap.add_argument("--quincena", help="AAAA-MM-1 o AAAA-MM-2")
-    ap.add_argument("--sin-anexo", action="store_true", help="no genera el informe técnico adjunto")
+    ap = argparse.ArgumentParser(description="Informe quincenal o mensual en el formato de documento del GORE.")
+    g = ap.add_mutually_exclusive_group()
+    g.add_argument("--mensual", metavar="AAAA-MM", help="mes completo (del 1 al último día)")
+    g.add_argument("--quincena", metavar="AAAA-MM", help="primera quincena del mes (del 1 al 15)")
+    ap.add_argument("--sin-anexo", action="store_true", help="no genera el anexo técnico")
     ap.add_argument("--salida", help="carpeta de salida (por defecto reportes/)")
     a = ap.parse_args()
-    desde, hasta = rango_quincena(a.quincena) if a.quincena else ultima_quincena_completa(datetime.now(PERU).date())
+    if a.mensual:
+        desde, hasta = rango_mes(a.mensual)
+    elif a.quincena:
+        desde, hasta = rango_primera_quincena(a.quincena)
+    else:
+        desde, hasta = ultimo_periodo(datetime.now(PERU).date())
     rutas, c = generar(desde, hasta, salida=a.salida, con_anexo=not a.sin_anexo)
     for r in rutas:
         print(f"Creado: {r}")
-    print(f"Periodo {desde:%d/%m/%Y} – {hasta:%d/%m/%Y} · cierre {f_fecha(c['cierre'])}")
+    print(f"Informe {c['tipo']} · periodo {desde:%d/%m/%Y} – {hasta:%d/%m/%Y} · cierre {f_fecha(c['cierre'])}")
+    if c["provisional_desde"]:
+        print(f"[AVISO] Las cifras de {MESES[hasta.month - 1]} son PROVISIONALES hasta el {f_fecha(c['provisional_desde'])}.")
 
 
 if __name__ == "__main__":

@@ -61,8 +61,34 @@ def test_documento_word_tiene_membrete_referencia_y_firma_en_blanco(cifras, tmp_
     assert "Firmado digitalmente" not in cuerpo          # nunca se simula una firma digital
 
 
-def test_generar_crea_documento_y_anexo(tmp_path):
-    rutas, _ = ro.generar(date(2026, 11, 16), date(2026, 11, 30), datos=DATOS, salida=tmp_path)
-    assert [r.name for r in rutas] == ["oficio_quincenal_2026-11-16_a_2026-11-30.docx",
-                                       "informe_quincenal_2026-11-16_a_2026-11-30.docx"]
+def test_generar_crea_informe_y_anexo_mensual(tmp_path):
+    rutas, c = ro.generar(date(2026, 11, 1), date(2026, 11, 30), datos=DATOS, salida=tmp_path)
+    assert c["tipo"] == "mensual"
+    assert [r.name for r in rutas] == ["informe_mensual_2026-11-01_a_2026-11-30.docx",
+                                       "anexo_tecnico_mensual_2026-11-01_a_2026-11-30.docx"]
     assert all(r.exists() and r.stat().st_size > 5000 for r in rutas)
+
+
+def test_tipo_de_periodo():
+    assert ro.tipo_periodo(date(2026, 11, 1), date(2026, 11, 15)) == "quincenal"
+    assert ro.tipo_periodo(date(2026, 11, 1), date(2026, 11, 30)) == "mensual"
+    assert ro.tipo_periodo(date(2026, 2, 1), date(2026, 2, 28)) == "mensual"
+    assert ro.tipo_periodo(date(2026, 11, 16), date(2026, 11, 30)) == "libre"
+
+
+def test_ultimo_periodo_segun_el_dia():
+    assert ro.ultimo_periodo(date(2026, 12, 16)) == (date(2026, 12, 1), date(2026, 12, 15))
+    assert ro.ultimo_periodo(date(2026, 12, 31)) == (date(2026, 12, 1), date(2026, 12, 15))
+    assert ro.ultimo_periodo(date(2026, 12, 1)) == (date(2026, 11, 1), date(2026, 11, 30))
+    assert ro.ultimo_periodo(date(2026, 12, 10)) == (date(2026, 11, 1), date(2026, 11, 30))
+    assert ro.ultimo_periodo(date(2027, 1, 3)) == (date(2026, 12, 1), date(2026, 12, 31))
+
+
+def test_textos_distintos_para_quincenal_y_mensual():
+    q = ro.cifras_periodo(date(2026, 11, 1), date(2026, 11, 15))
+    m = ro.cifras_periodo(date(2026, 11, 1), date(2026, 11, 30))
+    tq, tm = "\n".join(ro.redactar(q, DATOS)), "\n".join(ro.redactar(m, DATOS))
+    assert "primera quincena de noviembre" in tq and "En la quincena se devengaron" in tq
+    assert "correspondiente al mes de noviembre" in tm and "En el mes de noviembre se devengaron" in tm
+    assert "que el devengado de octubre" in tm            # comparación con el mes anterior (solo mensual)
+    assert "que el devengado de octubre" not in tq
