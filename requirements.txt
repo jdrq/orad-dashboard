@@ -1,0 +1,5 @@
+# Dependencias de la corrida diaria en la nube (workflow actualizacion-diaria.yml).
+# Versiones fijadas el 03/12/2026 (las que ya funcionaban). Para actualizar una:
+# cambiar el número, probar en una rama y recién entonces unir a main.
+playwright==1.65.3
+beautifulsoup4==4.15.0

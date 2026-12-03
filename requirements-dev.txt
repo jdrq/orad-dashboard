@@ -1,0 +1,4 @@
+# Para correr las pruebas:  pip install -r requirements-dev.txt  &&  python -m pytest
+# (no incluye Playwright: las pruebas no abren el navegador ni tocan el MEF).
+beautifulsoup4==4.15.0
+pytest==9.1.1
