@@ -192,13 +192,17 @@
 
     function bajar() { msgs.scrollTop = msgs.scrollHeight; }
     function burbuja(t, clase) { msgs.appendChild(el("div", { className: "orM " + clase, textContent: t })); bajar(); }
+    var hechas = {};
     function chips(lista) {
+      lista = lista.filter(function (t) { return !hechas[t]; });
+      if (!lista.length) return;
       var c = el("div", { className: "orChips" });
       lista.forEach(function (t) { c.appendChild(el("button", { type: "button", className: "orChip", textContent: t, onclick: function () { preguntar(t); } })); });
       msgs.appendChild(c); bajar();
     }
     function preguntar(t) {
       t = String(t).trim().slice(0, 120); if (!t) return;
+      hechas[t] = true;
       Array.prototype.forEach.call(msgs.querySelectorAll(".orChips"), function (c) { c.remove(); });
       burbuja(t, "u");
       cargar().then(function () {
