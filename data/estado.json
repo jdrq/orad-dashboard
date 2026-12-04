@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "actualizado": "2026-12-03T07:18:13-05:00",
-  "fecha_consulta_mef": "2026-12-03",
+  "actualizado": "2026-12-04T07:15:08-05:00",
+  "fecha_consulta_mef": "2026-12-04",
   "archivos": {
     "esperados": 17,
     "validos": 17
@@ -10,39 +10,24 @@
   "cierre_mensual": {
     "anio": 2026,
     "ultimo_mes_cerrado": 11,
-    "provisional": true,
-    "revisar_desde": "2026-12-04",
-    "confirmado_el": null
+    "provisional": false,
+    "revisar_desde": null,
+    "confirmado_el": "2026-12-04"
   },
   "calidad": {
-    "revisados": 974,
-    "alertas": 4,
+    "revisados": 976,
+    "alertas": 1,
     "avisos": 0,
     "detalle": [
       {
         "id": "C01",
         "severidad": "alerta",
         "mensaje": "munis_emergencia.xls · 140103-301214: MUNICIPALIDAD DISTRITAL DE ETEN: Compromiso > Certificación"
-      },
-      {
-        "id": "C01",
-        "severidad": "alerta",
-        "mensaje": "munis_emergencia.xls · 140111-301222: MUNICIPALIDAD DISTRITAL DE PICSI: Compromiso > Certificación"
-      },
-      {
-        "id": "C01",
-        "severidad": "alerta",
-        "mensaje": "munis_emergencia.xls · 140116-301227: MUNICIPALIDAD DISTRITAL DE CAYALTI: Compromiso > Certificación"
-      },
-      {
-        "id": "C01",
-        "severidad": "alerta",
-        "mensaje": "munis_emergencia.xls · 140304-301241: MUNICIPALIDAD DISTRITAL DE JAYANCA: Compromiso > Certificación"
       }
     ],
     "notas": []
   },
   "origen": "github-actions",
-  "corrida": "39",
-  "commit_datos": "594e6e2"
+  "corrida": "40",
+  "commit_datos": "57a87a4"
 }
