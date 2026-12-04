@@ -29,6 +29,39 @@ Dashboard web de ejecución presupuestal de inversiones del **Pliego 452 - GORE 
 
 ---
 
+## Cómo funciona hoy (actualizado el 03/12/2026)
+
+> Esta sección manda sobre el resto del documento: varias secciones de abajo describen etapas anteriores (Fase 2a manual, Task Scheduler) y se conservan como **modo manual de respaldo** y como historia del proyecto.
+
+```
+cron-job.org (07:07 y 12:07 Lima) ──dispara──▶ Actualización diaria MEF (GitHub Actions)
+                                                  │  1. descarga los 17 XLS (Playwright, sin ventana)
+                                                  │  2. valida 17/17 → commit y push a main
+                                                  │  3. verifica que GitHub Pages ya sirve los datos nuevos
+                                                  │  4. cierre mensual automático (solo si toca)
+                                                  │  5. serie diaria, alertas, resumen, cierres, estado.json
+                                                  ▼
+Vigilancia (GitHub, 13:37 Lima) ── lee data/estado.json ── >8 h: relanza la actualización
+                                                         └─ >26 h: queda en ROJO → correo de GitHub
+                                                  ▼
+GitHub Pages publica → dashboard + asistente + banner de estado
+```
+
+| Capa | Dónde |
+|---|---|
+| Bronce (archivos tal como los entrega el MEF) | `xls/` |
+| Plata (esquema en estrella, un registro por día) | `data/serie/*.csv` (`fact_*` y `dim_*`, ver `data/serie/LEEME.md`) |
+| Oro (lo que se muestra) | `index.html`, `data/resumen.json`, `data/alertas.json`, `data/cierres.json`, `data/estado.json`, reporte quincenal Word |
+
+- **Manual de operación (1 página):** [`docs/MANUAL_OPERATIVO.md`](docs/MANUAL_OPERATIVO.md)
+- **Pruebas:** `pip install -r requirements-dev.txt` y luego `python -m pytest` (corren solas en cada Pull Request con `.github/workflows/pruebas.yml`).
+- **Dependencias fijadas:** `requirements.txt` (nube), `requirements-reporte.txt` (reporte Word en la PC), `requirements-dev.txt` (pruebas).
+- **Informes quincenal (1 al 15) y mensual (1 al 30/31) en formato GORE:** [`docs/INFORMES_QUINCENAL_Y_MENSUAL.md`](docs/INFORMES_QUINCENAL_Y_MENSUAL.md) (`generar_reporte.bat` o `scripts/reporte_oficio.py`). Se generan en la PC y no se publican; el correo se envía a mano.
+- **Disparador externo:** el token de cron-job.org vence el **22/02/2027**; renovarlo antes.
+- `scripts/convertir_semestral.py` está **obsoleto** (se niega a correr sin `--forzar`): ver su encabezado.
+
+---
+
 ## Arquitectura
 
 El dashboard **no depende de ningún backend en producción**. El parseo de los `.xls` del día (que en realidad son HTML disfrazado, exportado por Consulta Amigable) ocurre **en vivo, en el navegador**, vía SheetJS embebido en `index.html`. Los datos históricos (años cerrados 2022–2025) se pre-procesan una sola vez con Python y se sirven como JSON estático. Dos módulos JS aparte (`data/devengado-mensual.js` y `data/devengado-mensual-sc.js`) alimentan los bloques de Devengado Mensual (2D y 6D) con lógica propia de "mes cerrado vs. mes parcial en curso", calculada en vivo contra la fecha real del navegador.
@@ -105,7 +138,7 @@ orad-dashboard/
 │   ├── generar_mensual.py           ← Genera data/mensual-actual.js desde los 2 XLS mensuales (con validaciones)
 │   ├── descargar_historicos.py      ← Descarga masiva de históricos (filtro de período calibrado por codegen)
 │   ├── cierre_mensual.py            ← Orquesta el cierre mensual completo (un solo comando)
-│   └── convertir_semestral.py       ← Genera historico_semestral.json (ranking GORES) desde xls/historico/
+│   └── convertir_semestral.py       ← OBSOLETO (no usar; ver su encabezado). Antes generaba historico_semestral.json
 └── xls/
     ├── (17 archivos del día — ver tabla abajo, se suben a Git)
     ├── historico/                   ← Manual. Fuente para scripts/convertir_semestral.py y
@@ -119,7 +152,9 @@ orad-dashboard/
 
 ---
 
-## Cómo Actualizar Diariamente
+## Cómo Actualizar Diariamente (modo manual de respaldo)
+
+> Desde noviembre de 2026 la actualización diaria corre sola en GitHub Actions (ver "Cómo funciona hoy"). Estos pasos se usan solo si la nube falla y hay que actualizar a mano.
 
 ### Paso 1 — Descargar los 17 XLS (Fase 2a — automatizado)
 
@@ -254,8 +289,8 @@ El dashboard funciona igual abriendo `index.html` con doble clic y con los XLS e
 
 ## Hoja de Ruta
 
-- **Fase 2a (actual):** descarga automatizada supervisada, con ventana de navegador visible y checkpoints de calidad (17/17 archivos, drill-down verificado, respaldo automático).
-- **Fase 2b (futura, diferida deliberadamente):** automatización desatendida vía Windows Task Scheduler — solo después de varias semanas adicionales de Fase 2a estable, sin fallos de descarga ni necesidad de intervención manual.
+- **Fase 2a (superada en nov. 2026 por la ejecución en GitHub Actions):** descarga automatizada supervisada, con ventana de navegador visible y checkpoints de calidad (17/17 archivos, drill-down verificado, respaldo automático).
+- **Fase 2b (resuelta de otra forma):** en lugar de Windows Task Scheduler se usó GitHub Actions + cron-job.org, con vigilancia en GitHub. Texto original: automatización desatendida vía Windows Task Scheduler — solo después de varias semanas adicionales de Fase 2a estable, sin fallos de descarga ni necesidad de intervención manual.
 - **Cerrado (07/07/2026):** `historico_progresivo.json` dejó de armarse manualmente — ahora lo genera `scripts/actualizar_hist_gores.py`, con la misma filosofía de validación cruzada y acumulación progresiva que Rubro. De paso se detectó y corrigió un error metodológico real: los promedios nacionales (`prom_dev_pct`/`prom_cert_pct`) usaban promedio simple en vez de ponderado por PIM.
 - **Cerrado (18/08/2026):** se agregaron los Bloques EMR y EMU (Categoría Presupuestal 0068 — Reducción de Vulnerabilidad y Atención de Emergencias), llevando el total de archivos diarios de 15 a 17. Se corrigió además un bug de raíz de codificación (usar `TextDecoder` con windows-1252 en vez de `codepage:1252` de SheetJS) que afectaba Ñ/tildes en cualquier archivo.
 - **Cerrado (31/08–02/09/2026):** cierre de Agosto y apertura de Setiembre en los tres pipelines (Bloque 2, Bloque 6, y Devengado Mensual 2D/6D/9). Agosto tuvo que corregirse dos veces por reclasificación tardía del MEF (ver nota en la sección de Devengado Mensual arriba). Se corrigió también un bug real en el render de Bloque 6 histórico: `index.html` leía el campo estático `av_pct`/`label` en vez de recalcular en vivo desde `dev_set`/`dev_ago`/PIM, lo que habría dejado setiembre invisible en el dashboard aunque el JSON ya tuviera el dato correcto — se agregó el helper `rbHistCorte()` para que esto no se repita cada mes.
@@ -284,7 +319,7 @@ Códigos de salida: `0` todo bien · `1` archivos fallidos o push bloqueado · `
 
 Opciones: `--solo NOMBRE ...`, `--sin-pausa`, `--headless`, `--reintentos N`, `--sin-git`, `--sin-verificar-web`.
 
-### Programar con el Programador de tareas de Windows
+### Alternativa: programar con el Programador de tareas de Windows (ya no es el camino oficial)
 Ejecución diaria sin ventana:
 `python scripts\descargar_xls_mef.py --sin-pausa --headless`
 (Iniciar en: la carpeta del proyecto). El PC debe estar encendido y con la sesión iniciada. El cierre mensual sigue siendo manual.
