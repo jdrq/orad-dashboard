@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "fecha_consulta_mef": "2026-12-04",
-  "avance_pliego_pct": 71.2,
+  "fecha_consulta_mef": "2026-12-05",
+  "avance_pliego_pct": 75.2,
   "ranking_gores": {
     "actual": {
-      "fecha": "2026-12-04",
-      "puesto": 18,
+      "fecha": "2026-12-05",
+      "puesto": 17,
       "total": 26,
-      "avance_pct": 71.2
+      "avance_pct": 75.2
     },
     "anterior": {
-      "fecha": "2026-11-04",
+      "fecha": "2026-11-05",
       "puesto": 19,
       "total": 26,
-      "avance_pct": 60.6
+      "avance_pct": 61.5
     }
   },
   "total": 7,
@@ -23,7 +23,7 @@
       "regla": "A1",
       "nivel": "alta",
       "ambito": "304-1697 GOB. REG. DPTO. LAMBAYEQUE - GERENCIA REGIONAL DE EDUCACIÓN LAMBAYEQUE",
-      "mensaje": "Avance 52.2%, 19.0 puntos por debajo del Pliego (71.2%).",
+      "mensaje": "Avance 52.2%, 23.0 puntos por debajo del Pliego (75.2%).",
       "saldo_por_devengar": 76500
     },
     {
@@ -44,29 +44,29 @@
       "regla": "A1",
       "nivel": "media",
       "ambito": "402-1002 REGION LAMBAYEQUE-HOSPITAL BELEN - LAMBAYEQUE",
-      "mensaje": "Avance 65.8%, 5.4 puntos por debajo del Pliego (71.2%).",
+      "mensaje": "Avance 65.8%, 9.4 puntos por debajo del Pliego (75.2%).",
+      "saldo_por_devengar": 3336496
+    },
+    {
+      "regla": "A2",
+      "nivel": "media",
+      "ambito": "402-1002 REGION LAMBAYEQUE-HOSPITAL BELEN - LAMBAYEQUE",
+      "mensaje": "Sin nuevo devengado desde el 28/11/2026; quedan S/ 3,336,496 por devengar.",
       "saldo_por_devengar": 3336496
     },
     {
       "regla": "A2",
       "nivel": "media",
       "ambito": "304-1697 GOB. REG. DPTO. LAMBAYEQUE - GERENCIA REGIONAL DE EDUCACIÓN LAMBAYEQUE",
-      "mensaje": "Sin nuevo devengado desde el 27/11/2026; quedan S/ 76,500 por devengar.",
+      "mensaje": "Sin nuevo devengado desde el 28/11/2026; quedan S/ 76,500 por devengar.",
       "saldo_por_devengar": 76500
     },
     {
       "regla": "A5",
       "nivel": "media",
       "ambito": "2578422 MEJORAMIENTO DEL SERVICIO DE EDUCACION SUPERIOR ARTISTICA EN ERNESTO LOPEZ MINDREAU DISTRITO DE CHICLAYO DE LA PROVINCIA DE CHICLAYO DEL DEPARTAMENTO DE LAMBAYEQUE",
-      "mensaje": "Avance 46.7% y sin nuevo devengado desde el 04/11/2026.",
+      "mensaje": "Avance 46.7% y sin nuevo devengado desde el 05/11/2026.",
       "saldo_por_devengar": 1826874
-    },
-    {
-      "regla": "A5",
-      "nivel": "media",
-      "ambito": "2358882 MEJORAMIENTO DEL SERVICIO EDUCATIVO EN LA I.E FEDERICO VILLARREAL DISTRITO DE CHICLAYO - PROVINCIA DE CHICLAYO - DEPARTAMENTO DE LAMBAYEQUE",
-      "mensaje": "Avance 11.4% y sin nuevo devengado desde el 04/11/2026.",
-      "saldo_por_devengar": 1801732
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "actualizado": "2026-12-04T07:15:08-05:00",
-  "fecha_consulta_mef": "2026-12-04",
+  "actualizado": "2026-12-05T07:15:16-05:00",
+  "fecha_consulta_mef": "2026-12-05",
   "archivos": {
     "esperados": 17,
     "validos": 17
@@ -17,17 +17,27 @@
   "calidad": {
     "revisados": 976,
     "alertas": 1,
-    "avisos": 0,
+    "avisos": 2,
     "detalle": [
       {
         "id": "C01",
         "severidad": "alerta",
-        "mensaje": "munis_emergencia.xls · 140103-301214: MUNICIPALIDAD DISTRITAL DE ETEN: Compromiso > Certificación"
+        "mensaje": "munis_emergencia.xls · 140302-301239: MUNICIPALIDAD DISTRITAL DE CHOCHOPE: Compromiso > Certificación"
+      },
+      {
+        "id": "C08",
+        "severidad": "aviso",
+        "mensaje": "El devengado subió S/ 23,698,522 desde el 2026-12-04 (3.1% del PIM en 1 día(s)): más de lo habitual."
+      },
+      {
+        "id": "C09",
+        "severidad": "aviso",
+        "mensaje": "El PIM del Pliego cambió -8,808,782 desde el 2026-12-04 (S/ 761,507,556 → S/ 752,698,774)."
       }
     ],
     "notas": []
   },
   "origen": "github-actions",
-  "corrida": "40",
-  "commit_datos": "57a87a4"
+  "corrida": "41",
+  "commit_datos": "5c33c22"
 }

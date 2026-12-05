@@ -1,21 +1,22 @@
-# Alertas de ejecución — consulta MEF 04/12/2026
+# Alertas de ejecución — consulta MEF 05/12/2026
 
-Avance del Pliego 452 (solo proyectos): **71.2%** · 7 alertas (3 de nivel alto).
+Avance del Pliego 452 (solo proyectos): **75.2%** · 7 alertas (3 de nivel alto).
 
-Puesto entre gobiernos regionales por avance: **18 de 26** (el 04/11/2026: 19).
+Puesto entre gobiernos regionales por avance: **17 de 26** (el 05/11/2026: 19).
 
 ## A1 · Unidades ejecutoras por debajo del avance del Pliego (2)
 
 | Nivel | Ámbito | Detalle |
 |---|---|---|
-| alta | 304-1697 GOB. REG. DPTO. LAMBAYEQUE - GERENCIA REGIONAL DE EDUCACIÓN LAMBAYEQUE | Avance 52.2%, 19.0 puntos por debajo del Pliego (71.2%). |
-| media | 402-1002 REGION LAMBAYEQUE-HOSPITAL BELEN - LAMBAYEQUE | Avance 65.8%, 5.4 puntos por debajo del Pliego (71.2%). |
+| alta | 304-1697 GOB. REG. DPTO. LAMBAYEQUE - GERENCIA REGIONAL DE EDUCACIÓN LAMBAYEQUE | Avance 52.2%, 23.0 puntos por debajo del Pliego (75.2%). |
+| media | 402-1002 REGION LAMBAYEQUE-HOSPITAL BELEN - LAMBAYEQUE | Avance 65.8%, 9.4 puntos por debajo del Pliego (75.2%). |
 
-## A2 · Unidades ejecutoras sin nuevo devengado (1)
+## A2 · Unidades ejecutoras sin nuevo devengado (2)
 
 | Nivel | Ámbito | Detalle |
 |---|---|---|
-| media | 304-1697 GOB. REG. DPTO. LAMBAYEQUE - GERENCIA REGIONAL DE EDUCACIÓN LAMBAYEQUE | Sin nuevo devengado desde el 27/11/2026; quedan S/ 76,500 por devengar. |
+| media | 402-1002 REGION LAMBAYEQUE-HOSPITAL BELEN - LAMBAYEQUE | Sin nuevo devengado desde el 28/11/2026; quedan S/ 3,336,496 por devengar. |
+| media | 304-1697 GOB. REG. DPTO. LAMBAYEQUE - GERENCIA REGIONAL DE EDUCACIÓN LAMBAYEQUE | Sin nuevo devengado desde el 28/11/2026; quedan S/ 76,500 por devengar. |
 
 ## A4 · Proyectos grandes sin devengado (2)
 
@@ -24,11 +25,10 @@ Puesto entre gobiernos regionales por avance: **18 de 26** (el 04/11/2026: 19).
 | alta | 2685086 CREACION DEL SERVICIO DE PRACTICA DEPORTIVA Y/O RECREATIVA EN LA HABILITACION URBANA MUNICIPAL DISTRITO DE LA VICTORIA DE LA PROVINCIA DE CHICLAYO DEL DEPARTAMENTO DE LAMBAYEQUE | PIM S/ 1,387,707 sin ningún devengado. |
 | alta | 2708429 ADQUISICION DE CAMIONETA Y MOTOCICLETA; EN EL(LA) GOBIERNO REGIONAL DE LAMBAYEQUE DISTRITO DE CHICLAYO, PROVINCIA CHICLAYO, DEPARTAMENTO LAMBAYEQUE | PIM S/ 1,028,715 sin ningún devengado. |
 
-## A5 · Proyectos grandes detenidos (2)
+## A5 · Proyectos grandes detenidos (1)
 
 | Nivel | Ámbito | Detalle |
 |---|---|---|
-| media | 2578422 MEJORAMIENTO DEL SERVICIO DE EDUCACION SUPERIOR ARTISTICA EN ERNESTO LOPEZ MINDREAU DISTRITO DE CHICLAYO DE LA PROVINCIA DE CHICLAYO DEL DEPARTAMENTO DE LAMBAYEQUE | Avance 46.7% y sin nuevo devengado desde el 04/11/2026. |
-| media | 2358882 MEJORAMIENTO DEL SERVICIO EDUCATIVO EN LA I.E FEDERICO VILLARREAL DISTRITO DE CHICLAYO - PROVINCIA DE CHICLAYO - DEPARTAMENTO DE LAMBAYEQUE | Avance 11.4% y sin nuevo devengado desde el 04/11/2026. |
+| media | 2578422 MEJORAMIENTO DEL SERVICIO DE EDUCACION SUPERIOR ARTISTICA EN ERNESTO LOPEZ MINDREAU DISTRITO DE CHICLAYO DE LA PROVINCIA DE CHICLAYO DEL DEPARTAMENTO DE LAMBAYEQUE | Avance 46.7% y sin nuevo devengado desde el 05/11/2026. |
 
 _Umbrales propuestos, pendientes de validar con la jefatura (ver scripts/alertas.py)._

@@ -17,7 +17,7 @@
    "mes": 2,
    "certificacion": 49259485,
    "compromiso_anual": 194962527,
-   "atencion_mensual": 117200562,
+   "atencion_mensual": 115981754,
    "devengado": 68587989,
    "girado": 71415737,
    "pim": null,
@@ -57,7 +57,7 @@
    "mes": 6,
    "certificacion": 12348332,
    "compromiso_anual": 42738846,
-   "atencion_mensual": 77952426,
+   "atencion_mensual": 77947426,
    "devengado": 54556339,
    "girado": 42384235,
    "pim": 774794996.0,
@@ -114,7 +114,7 @@
    "pim_origen": "consulta del 30/11/2026 (referencial)"
   }
  ],
- "fecha_consulta": "2026-12-04",
+ "fecha_consulta": "2026-12-05",
  "sede_central": [
   {
    "mes": 1,
@@ -130,7 +130,7 @@
    "mes": 2,
    "certificacion": 59115486,
    "compromiso_anual": 86164905,
-   "atencion_mensual": 103325726,
+   "atencion_mensual": 102106918,
    "devengado": 55406542,
    "girado": 55487396,
    "pim": null,
@@ -170,7 +170,7 @@
    "mes": 6,
    "certificacion": 6074139,
    "compromiso_anual": 7273759,
-   "atencion_mensual": 15154814,
+   "atencion_mensual": 15149814,
    "devengado": 32145085,
    "girado": 21223923,
    "pim": 456977622.0,
