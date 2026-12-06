@@ -1,22 +1,22 @@
 {
   "version": 1,
-  "fecha_consulta_mef": "2026-12-05",
+  "fecha_consulta_mef": "2026-12-06",
   "avance_pliego_pct": 75.2,
   "ranking_gores": {
     "actual": {
-      "fecha": "2026-12-05",
+      "fecha": "2026-12-06",
       "puesto": 17,
       "total": 26,
       "avance_pct": 75.2
     },
     "anterior": {
-      "fecha": "2026-11-05",
+      "fecha": "2026-11-06",
       "puesto": 19,
       "total": 26,
-      "avance_pct": 61.5
+      "avance_pct": 61.8
     }
   },
-  "total": 7,
+  "total": 8,
   "altas": 3,
   "alertas": [
     {
@@ -51,22 +51,29 @@
       "regla": "A2",
       "nivel": "media",
       "ambito": "402-1002 REGION LAMBAYEQUE-HOSPITAL BELEN - LAMBAYEQUE",
-      "mensaje": "Sin nuevo devengado desde el 28/11/2026; quedan S/ 3,336,496 por devengar.",
+      "mensaje": "Sin nuevo devengado desde el 29/11/2026; quedan S/ 3,336,496 por devengar.",
       "saldo_por_devengar": 3336496
     },
     {
       "regla": "A2",
       "nivel": "media",
       "ambito": "304-1697 GOB. REG. DPTO. LAMBAYEQUE - GERENCIA REGIONAL DE EDUCACIÓN LAMBAYEQUE",
-      "mensaje": "Sin nuevo devengado desde el 28/11/2026; quedan S/ 76,500 por devengar.",
+      "mensaje": "Sin nuevo devengado desde el 29/11/2026; quedan S/ 76,500 por devengar.",
       "saldo_por_devengar": 76500
     },
     {
       "regla": "A5",
       "nivel": "media",
       "ambito": "2578422 MEJORAMIENTO DEL SERVICIO DE EDUCACION SUPERIOR ARTISTICA EN ERNESTO LOPEZ MINDREAU DISTRITO DE CHICLAYO DE LA PROVINCIA DE CHICLAYO DEL DEPARTAMENTO DE LAMBAYEQUE",
-      "mensaje": "Avance 46.7% y sin nuevo devengado desde el 05/11/2026.",
+      "mensaje": "Avance 46.7% y sin nuevo devengado desde el 06/11/2026.",
       "saldo_por_devengar": 1826874
+    },
+    {
+      "regla": "A5",
+      "nivel": "media",
+      "ambito": "2078109 CONSTRUCCION E IMPLEMENTACION DEL CENTRO DE OPERACIONES REGIONAL - COER - DE LA REGION DE LAMBAYEQUE",
+      "mensaje": "Avance 48.5% y sin nuevo devengado desde el 06/11/2026.",
+      "saldo_por_devengar": 1049664
     }
   ]
 }
