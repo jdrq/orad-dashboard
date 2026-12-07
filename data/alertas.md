@@ -1,4 +1,4 @@
-# Alertas de ejecución — consulta MEF 06/12/2026
+# Alertas de ejecución — consulta MEF 07/12/2026
 
 Avance del Pliego 452 (solo proyectos): **75.2%** · 8 alertas (3 de nivel alto).
 
@@ -15,8 +15,8 @@ Puesto entre gobiernos regionales por avance: **17 de 26** (el 06/11/2026: 19).
 
 | Nivel | Ámbito | Detalle |
 |---|---|---|
-| media | 402-1002 REGION LAMBAYEQUE-HOSPITAL BELEN - LAMBAYEQUE | Sin nuevo devengado desde el 29/11/2026; quedan S/ 3,336,496 por devengar. |
-| media | 304-1697 GOB. REG. DPTO. LAMBAYEQUE - GERENCIA REGIONAL DE EDUCACIÓN LAMBAYEQUE | Sin nuevo devengado desde el 29/11/2026; quedan S/ 76,500 por devengar. |
+| media | 402-1002 REGION LAMBAYEQUE-HOSPITAL BELEN - LAMBAYEQUE | Sin nuevo devengado desde el 30/11/2026; quedan S/ 3,336,496 por devengar. |
+| media | 304-1697 GOB. REG. DPTO. LAMBAYEQUE - GERENCIA REGIONAL DE EDUCACIÓN LAMBAYEQUE | Sin nuevo devengado desde el 30/11/2026; quedan S/ 76,500 por devengar. |
 
 ## A4 · Proyectos grandes sin devengado (2)
 

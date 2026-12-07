@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "fecha_consulta_mef": "2026-12-06",
+  "fecha_consulta_mef": "2026-12-07",
   "avance_pliego_pct": 75.2,
   "ranking_gores": {
     "actual": {
-      "fecha": "2026-12-06",
+      "fecha": "2026-12-07",
       "puesto": 17,
       "total": 26,
       "avance_pct": 75.2
@@ -51,14 +51,14 @@
       "regla": "A2",
       "nivel": "media",
       "ambito": "402-1002 REGION LAMBAYEQUE-HOSPITAL BELEN - LAMBAYEQUE",
-      "mensaje": "Sin nuevo devengado desde el 29/11/2026; quedan S/ 3,336,496 por devengar.",
+      "mensaje": "Sin nuevo devengado desde el 30/11/2026; quedan S/ 3,336,496 por devengar.",
       "saldo_por_devengar": 3336496
     },
     {
       "regla": "A2",
       "nivel": "media",
       "ambito": "304-1697 GOB. REG. DPTO. LAMBAYEQUE - GERENCIA REGIONAL DE EDUCACIÓN LAMBAYEQUE",
-      "mensaje": "Sin nuevo devengado desde el 29/11/2026; quedan S/ 76,500 por devengar.",
+      "mensaje": "Sin nuevo devengado desde el 30/11/2026; quedan S/ 76,500 por devengar.",
       "saldo_por_devengar": 76500
     },
     {
