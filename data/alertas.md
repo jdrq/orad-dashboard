@@ -1,22 +1,23 @@
-# Alertas de ejecución — consulta MEF 07/12/2026
+# Alertas de ejecución — consulta MEF 08/12/2026
 
-Avance del Pliego 452 (solo proyectos): **75.2%** · 8 alertas (3 de nivel alto).
+Avance del Pliego 452 (solo proyectos): **75.4%** · 9 alertas (3 de nivel alto).
 
-Puesto entre gobiernos regionales por avance: **17 de 26** (el 06/11/2026: 19).
+Puesto entre gobiernos regionales por avance: **18 de 26** (el 06/11/2026: 19).
 
 ## A1 · Unidades ejecutoras por debajo del avance del Pliego (2)
 
 | Nivel | Ámbito | Detalle |
 |---|---|---|
-| alta | 304-1697 GOB. REG. DPTO. LAMBAYEQUE - GERENCIA REGIONAL DE EDUCACIÓN LAMBAYEQUE | Avance 52.2%, 23.0 puntos por debajo del Pliego (75.2%). |
-| media | 402-1002 REGION LAMBAYEQUE-HOSPITAL BELEN - LAMBAYEQUE | Avance 65.8%, 9.4 puntos por debajo del Pliego (75.2%). |
+| alta | 304-1697 GOB. REG. DPTO. LAMBAYEQUE - GERENCIA REGIONAL DE EDUCACIÓN LAMBAYEQUE | Avance 52.2%, 23.2 puntos por debajo del Pliego (75.4%). |
+| media | 402-1002 REGION LAMBAYEQUE-HOSPITAL BELEN - LAMBAYEQUE | Avance 65.8%, 9.6 puntos por debajo del Pliego (75.4%). |
 
-## A2 · Unidades ejecutoras sin nuevo devengado (2)
+## A2 · Unidades ejecutoras sin nuevo devengado (3)
 
 | Nivel | Ámbito | Detalle |
 |---|---|---|
-| media | 402-1002 REGION LAMBAYEQUE-HOSPITAL BELEN - LAMBAYEQUE | Sin nuevo devengado desde el 30/11/2026; quedan S/ 3,336,496 por devengar. |
-| media | 304-1697 GOB. REG. DPTO. LAMBAYEQUE - GERENCIA REGIONAL DE EDUCACIÓN LAMBAYEQUE | Sin nuevo devengado desde el 30/11/2026; quedan S/ 76,500 por devengar. |
+| media | 402-1002 REGION LAMBAYEQUE-HOSPITAL BELEN - LAMBAYEQUE | Sin nuevo devengado desde el 01/12/2026; quedan S/ 3,336,496 por devengar. |
+| media | 403-1422 REGION LAMBAYEQUE- HOSPITAL REGIONAL LAMBAYEQUE | Sin nuevo devengado desde el 01/12/2026; quedan S/ 1,197,656 por devengar. |
+| media | 304-1697 GOB. REG. DPTO. LAMBAYEQUE - GERENCIA REGIONAL DE EDUCACIÓN LAMBAYEQUE | Sin nuevo devengado desde el 01/12/2026; quedan S/ 76,500 por devengar. |
 
 ## A4 · Proyectos grandes sin devengado (2)
 

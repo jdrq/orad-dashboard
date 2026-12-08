@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "fecha_consulta_mef": "2026-12-07",
-  "avance_pliego_pct": 75.2,
+  "fecha_consulta_mef": "2026-12-08",
+  "avance_pliego_pct": 75.4,
   "ranking_gores": {
     "actual": {
-      "fecha": "2026-12-07",
-      "puesto": 17,
+      "fecha": "2026-12-08",
+      "puesto": 18,
       "total": 26,
-      "avance_pct": 75.2
+      "avance_pct": 75.4
     },
     "anterior": {
       "fecha": "2026-11-06",
@@ -16,14 +16,14 @@
       "avance_pct": 61.8
     }
   },
-  "total": 8,
+  "total": 9,
   "altas": 3,
   "alertas": [
     {
       "regla": "A1",
       "nivel": "alta",
       "ambito": "304-1697 GOB. REG. DPTO. LAMBAYEQUE - GERENCIA REGIONAL DE EDUCACIÓN LAMBAYEQUE",
-      "mensaje": "Avance 52.2%, 23.0 puntos por debajo del Pliego (75.2%).",
+      "mensaje": "Avance 52.2%, 23.2 puntos por debajo del Pliego (75.4%).",
       "saldo_por_devengar": 76500
     },
     {
@@ -44,21 +44,28 @@
       "regla": "A1",
       "nivel": "media",
       "ambito": "402-1002 REGION LAMBAYEQUE-HOSPITAL BELEN - LAMBAYEQUE",
-      "mensaje": "Avance 65.8%, 9.4 puntos por debajo del Pliego (75.2%).",
+      "mensaje": "Avance 65.8%, 9.6 puntos por debajo del Pliego (75.4%).",
       "saldo_por_devengar": 3336496
     },
     {
       "regla": "A2",
       "nivel": "media",
       "ambito": "402-1002 REGION LAMBAYEQUE-HOSPITAL BELEN - LAMBAYEQUE",
-      "mensaje": "Sin nuevo devengado desde el 30/11/2026; quedan S/ 3,336,496 por devengar.",
+      "mensaje": "Sin nuevo devengado desde el 01/12/2026; quedan S/ 3,336,496 por devengar.",
       "saldo_por_devengar": 3336496
     },
     {
       "regla": "A2",
       "nivel": "media",
+      "ambito": "403-1422 REGION LAMBAYEQUE- HOSPITAL REGIONAL LAMBAYEQUE",
+      "mensaje": "Sin nuevo devengado desde el 01/12/2026; quedan S/ 1,197,656 por devengar.",
+      "saldo_por_devengar": 1197656
+    },
+    {
+      "regla": "A2",
+      "nivel": "media",
       "ambito": "304-1697 GOB. REG. DPTO. LAMBAYEQUE - GERENCIA REGIONAL DE EDUCACIÓN LAMBAYEQUE",
-      "mensaje": "Sin nuevo devengado desde el 30/11/2026; quedan S/ 76,500 por devengar.",
+      "mensaje": "Sin nuevo devengado desde el 01/12/2026; quedan S/ 76,500 por devengar.",
       "saldo_por_devengar": 76500
     },
     {

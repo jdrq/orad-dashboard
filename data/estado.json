@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "actualizado": "2026-12-07T07:15:23-05:00",
-  "fecha_consulta_mef": "2026-12-07",
+  "actualizado": "2026-12-08T07:15:09-05:00",
+  "fecha_consulta_mef": "2026-12-08",
   "archivos": {
     "esperados": 17,
     "validos": 17
@@ -16,12 +16,28 @@
   },
   "calidad": {
     "revisados": 976,
-    "alertas": 0,
+    "alertas": 3,
     "avisos": 0,
-    "detalle": [],
+    "detalle": [
+      {
+        "id": "C01",
+        "severidad": "alerta",
+        "mensaje": "munis_emergencia.xls · 140104-301215: MUNICIPALIDAD DISTRITAL DE ETEN PUERTO: Compromiso > Certificación"
+      },
+      {
+        "id": "C01",
+        "severidad": "alerta",
+        "mensaje": "munis_emergencia.xls · 140115-301226: MUNICIPALIDAD DISTRITAL DE ZAÑA: Compromiso > Certificación"
+      },
+      {
+        "id": "C01",
+        "severidad": "alerta",
+        "mensaje": "munis_emergencia.xls · 140312-301249: MUNICIPALIDAD DISTRITAL DE TUCUME: Compromiso > Certificación"
+      }
+    ],
     "notas": []
   },
   "origen": "github-actions",
-  "corrida": "43",
-  "commit_datos": "634847c"
+  "corrida": "44",
+  "commit_datos": "6a2d6eb"
 }

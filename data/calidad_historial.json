@@ -505,6 +505,42 @@
     "avisos": 0
    },
    "registrado": "2026-12-07T12:15:24+00:00"
+  },
+  {
+   "fecha": "2026-12-08",
+   "pliego": {
+    "pim": 752698774.0,
+    "certificacion": 734552643.0,
+    "devengado": 567214563.0,
+    "girado": 533199346.0,
+    "avance": 75.4
+   },
+   "ue_cantidad": 10,
+   "tamanios": {
+    "funciones_pliego.xls": 34921,
+    "gore_devengado_mes.xls": 30216,
+    "munis_emergencia.xls": 71384,
+    "nacional_gores.xls": 50791,
+    "proyecto_emergencia.xls": 20453,
+    "proyectos_sede_central.xls": 419569,
+    "rubro_agricultura.xls": 17381,
+    "rubro_h_belen.xls": 17367,
+    "rubro_h_mercedes.xls": 17383,
+    "rubro_h_regional.xls": 18892,
+    "rubro_peot.xls": 18923,
+    "rubro_pliego.xls": 21786,
+    "rubro_salud.xls": 17374,
+    "rubro_sede_central.xls": 21907,
+    "rubro_transportes.xls": 15864,
+    "sede_devengado_mes.xls": 31846,
+    "ue_pliego.xls": 27941
+   },
+   "controles": {
+    "revisados": 976,
+    "alertas": 3,
+    "avisos": 0
+   },
+   "registrado": "2026-12-08T12:15:09+00:00"
   }
  ]
 }
