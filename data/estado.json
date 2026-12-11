@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "actualizado": "2026-12-10T07:15:25-05:00",
-  "fecha_consulta_mef": "2026-12-10",
+  "actualizado": "2026-12-11T07:15:53-05:00",
+  "fecha_consulta_mef": "2026-12-11",
   "archivos": {
     "esperados": 17,
     "validos": 17
@@ -15,24 +15,19 @@
     "confirmado_el": "2026-12-04"
   },
   "calidad": {
-    "revisados": 976,
-    "alertas": 1,
+    "revisados": 971,
+    "alertas": 0,
     "avisos": 1,
     "detalle": [
       {
-        "id": "C01",
-        "severidad": "alerta",
-        "mensaje": "munis_emergencia.xls · 140304-301241: MUNICIPALIDAD DISTRITAL DE JAYANCA: Compromiso > Certificación"
-      },
-      {
         "id": "C09",
         "severidad": "aviso",
-        "mensaje": "El PIM del Pliego cambió -446,636 desde el 2026-12-09 (S/ 752,698,774 → S/ 752,252,138)."
+        "mensaje": "El PIM del Pliego cambió -1,711,510 desde el 2026-12-10 (S/ 752,252,138 → S/ 750,540,628)."
       }
     ],
     "notas": []
   },
   "origen": "github-actions",
-  "corrida": "46",
-  "commit_datos": "8c19d2c"
+  "corrida": "47",
+  "commit_datos": "03402ef"
 }
