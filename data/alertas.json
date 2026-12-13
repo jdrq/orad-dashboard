@@ -1,37 +1,37 @@
 {
   "version": 1,
-  "fecha_consulta_mef": "2026-12-11",
-  "avance_pliego_pct": 76.4,
+  "fecha_consulta_mef": "2026-12-13",
+  "avance_pliego_pct": 76.9,
   "ranking_gores": {
     "actual": {
-      "fecha": "2026-12-11",
+      "fecha": "2026-12-13",
       "puesto": 16,
       "total": 26,
-      "avance_pct": 76.4
+      "avance_pct": 76.9
     },
     "anterior": {
-      "fecha": "2026-11-11",
+      "fecha": "2026-11-12",
       "puesto": 20,
       "total": 26,
-      "avance_pct": 62.1
+      "avance_pct": 62.5
     }
   },
-  "total": 11,
-  "altas": 4,
+  "total": 7,
+  "altas": 3,
   "alertas": [
     {
       "regla": "A1",
       "nivel": "alta",
       "ambito": "402-1002 REGION LAMBAYEQUE-HOSPITAL BELEN - LAMBAYEQUE",
-      "mensaje": "Avance 65.8%, 10.6 puntos por debajo del Pliego (76.4%).",
-      "saldo_por_devengar": 3336496
+      "mensaje": "Avance 65.9%, 11.0 puntos por debajo del Pliego (76.9%).",
+      "saldo_por_devengar": 3325496
     },
     {
       "regla": "A1",
       "nivel": "alta",
       "ambito": "304-1697 GOB. REG. DPTO. LAMBAYEQUE - GERENCIA REGIONAL DE EDUCACIÓN LAMBAYEQUE",
-      "mensaje": "Avance 52.2%, 24.2 puntos por debajo del Pliego (76.4%).",
-      "saldo_por_devengar": 76500
+      "mensaje": "Avance 55.8%, 21.1 puntos por debajo del Pliego (76.9%).",
+      "saldo_por_devengar": 70800
     },
     {
       "regla": "A4",
@@ -41,59 +41,31 @@
       "saldo_por_devengar": 1387707
     },
     {
-      "regla": "A4",
-      "nivel": "alta",
-      "ambito": "2708429 ADQUISICION DE CAMIONETA Y MOTOCICLETA; EN EL(LA) GOBIERNO REGIONAL DE LAMBAYEQUE DISTRITO DE CHICLAYO, PROVINCIA CHICLAYO, DEPARTAMENTO LAMBAYEQUE",
-      "mensaje": "PIM S/ 1,028,715 sin ningún devengado.",
-      "saldo_por_devengar": 1028715
-    },
-    {
-      "regla": "A2",
-      "nivel": "media",
-      "ambito": "402-1002 REGION LAMBAYEQUE-HOSPITAL BELEN - LAMBAYEQUE",
-      "mensaje": "Sin nuevo devengado desde el 04/12/2026; quedan S/ 3,336,496 por devengar.",
-      "saldo_por_devengar": 3336496
-    },
-    {
-      "regla": "A2",
-      "nivel": "media",
-      "ambito": "400-860 REGION LAMBAYEQUE-SALUD",
-      "mensaje": "Sin nuevo devengado desde el 04/12/2026; quedan S/ 3,153,386 por devengar.",
-      "saldo_por_devengar": 3153386
-    },
-    {
       "regla": "A2",
       "nivel": "media",
       "ambito": "403-1422 REGION LAMBAYEQUE- HOSPITAL REGIONAL LAMBAYEQUE",
-      "mensaje": "Sin nuevo devengado desde el 04/12/2026; quedan S/ 1,197,656 por devengar.",
+      "mensaje": "Sin nuevo devengado desde el 06/12/2026; quedan S/ 1,197,656 por devengar.",
       "saldo_por_devengar": 1197656
     },
     {
       "regla": "A2",
       "nivel": "media",
       "ambito": "200-857 REGION LAMBAYEQUE-TRANSPORTES",
-      "mensaje": "Sin nuevo devengado desde el 04/12/2026; quedan S/ 1,099,566 por devengar.",
+      "mensaje": "Sin nuevo devengado desde el 06/12/2026; quedan S/ 1,099,566 por devengar.",
       "saldo_por_devengar": 1099566
     },
     {
       "regla": "A2",
       "nivel": "media",
       "ambito": "401-1001 REGION LAMBAYEQUE-HOSPITAL REGIONAL DOCENTE LAS MERCEDES- CHICLAYO",
-      "mensaje": "Sin nuevo devengado desde el 04/12/2026; quedan S/ 441,784 por devengar.",
+      "mensaje": "Sin nuevo devengado desde el 06/12/2026; quedan S/ 441,784 por devengar.",
       "saldo_por_devengar": 441784
-    },
-    {
-      "regla": "A2",
-      "nivel": "media",
-      "ambito": "304-1697 GOB. REG. DPTO. LAMBAYEQUE - GERENCIA REGIONAL DE EDUCACIÓN LAMBAYEQUE",
-      "mensaje": "Sin nuevo devengado desde el 04/12/2026; quedan S/ 76,500 por devengar.",
-      "saldo_por_devengar": 76500
     },
     {
       "regla": "A5",
       "nivel": "media",
       "ambito": "2578422 MEJORAMIENTO DEL SERVICIO DE EDUCACION SUPERIOR ARTISTICA EN ERNESTO LOPEZ MINDREAU DISTRITO DE CHICLAYO DE LA PROVINCIA DE CHICLAYO DEL DEPARTAMENTO DE LAMBAYEQUE",
-      "mensaje": "Avance 46.7% y sin nuevo devengado desde el 11/11/2026.",
+      "mensaje": "Avance 46.7% y sin nuevo devengado desde el 12/11/2026.",
       "saldo_por_devengar": 1826874
     }
   ]
