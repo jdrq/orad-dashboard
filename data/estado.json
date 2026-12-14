@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "actualizado": "2026-12-13T07:11:23-05:00",
-  "fecha_consulta_mef": "2026-12-13",
+  "actualizado": "2026-12-14T07:11:28-05:00",
+  "fecha_consulta_mef": "2026-12-14",
   "archivos": {
     "esperados": 17,
     "validos": 17
@@ -17,17 +17,11 @@
   "calidad": {
     "revisados": 971,
     "alertas": 0,
-    "avisos": 1,
-    "detalle": [
-      {
-        "id": "C10",
-        "severidad": "aviso",
-        "mensaje": "Pasaron 2 días entre la consulta del 2026-12-11 y la del 2026-12-13: faltan registros intermedios."
-      }
-    ],
+    "avisos": 0,
+    "detalle": [],
     "notas": []
   },
   "origen": "github-actions",
-  "corrida": "49",
-  "commit_datos": "cd8fb7f"
+  "corrida": "50",
+  "commit_datos": "2d4dbb7"
 }

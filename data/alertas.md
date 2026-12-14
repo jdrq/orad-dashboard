@@ -1,8 +1,8 @@
-# Alertas de ejecución — consulta MEF 13/12/2026
+# Alertas de ejecución — consulta MEF 14/12/2026
 
 Avance del Pliego 452 (solo proyectos): **76.9%** · 7 alertas (3 de nivel alto).
 
-Puesto entre gobiernos regionales por avance: **16 de 26** (el 12/11/2026: 20).
+Puesto entre gobiernos regionales por avance: **16 de 26** (el 14/11/2026: 20).
 
 ## A1 · Unidades ejecutoras por debajo del avance del Pliego (2)
 
@@ -15,9 +15,9 @@ Puesto entre gobiernos regionales por avance: **16 de 26** (el 12/11/2026: 20).
 
 | Nivel | Ámbito | Detalle |
 |---|---|---|
-| media | 403-1422 REGION LAMBAYEQUE- HOSPITAL REGIONAL LAMBAYEQUE | Sin nuevo devengado desde el 06/12/2026; quedan S/ 1,197,656 por devengar. |
-| media | 200-857 REGION LAMBAYEQUE-TRANSPORTES | Sin nuevo devengado desde el 06/12/2026; quedan S/ 1,099,566 por devengar. |
-| media | 401-1001 REGION LAMBAYEQUE-HOSPITAL REGIONAL DOCENTE LAS MERCEDES- CHICLAYO | Sin nuevo devengado desde el 06/12/2026; quedan S/ 441,784 por devengar. |
+| media | 403-1422 REGION LAMBAYEQUE- HOSPITAL REGIONAL LAMBAYEQUE | Sin nuevo devengado desde el 07/12/2026; quedan S/ 1,197,656 por devengar. |
+| media | 200-857 REGION LAMBAYEQUE-TRANSPORTES | Sin nuevo devengado desde el 07/12/2026; quedan S/ 1,099,566 por devengar. |
+| media | 401-1001 REGION LAMBAYEQUE-HOSPITAL REGIONAL DOCENTE LAS MERCEDES- CHICLAYO | Sin nuevo devengado desde el 07/12/2026; quedan S/ 441,784 por devengar. |
 
 ## A4 · Proyectos grandes sin devengado (1)
 
@@ -29,6 +29,6 @@ Puesto entre gobiernos regionales por avance: **16 de 26** (el 12/11/2026: 20).
 
 | Nivel | Ámbito | Detalle |
 |---|---|---|
-| media | 2578422 MEJORAMIENTO DEL SERVICIO DE EDUCACION SUPERIOR ARTISTICA EN ERNESTO LOPEZ MINDREAU DISTRITO DE CHICLAYO DE LA PROVINCIA DE CHICLAYO DEL DEPARTAMENTO DE LAMBAYEQUE | Avance 46.7% y sin nuevo devengado desde el 12/11/2026. |
+| media | 2578422 MEJORAMIENTO DEL SERVICIO DE EDUCACION SUPERIOR ARTISTICA EN ERNESTO LOPEZ MINDREAU DISTRITO DE CHICLAYO DE LA PROVINCIA DE CHICLAYO DEL DEPARTAMENTO DE LAMBAYEQUE | Avance 46.7% y sin nuevo devengado desde el 14/11/2026. |
 
 _Umbrales propuestos, pendientes de validar con la jefatura (ver scripts/alertas.py)._

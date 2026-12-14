@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "fecha_consulta_mef": "2026-12-13",
+  "fecha_consulta_mef": "2026-12-14",
   "avance_pliego_pct": 76.9,
   "ranking_gores": {
     "actual": {
-      "fecha": "2026-12-13",
+      "fecha": "2026-12-14",
       "puesto": 16,
       "total": 26,
       "avance_pct": 76.9
     },
     "anterior": {
-      "fecha": "2026-11-12",
+      "fecha": "2026-11-14",
       "puesto": 20,
       "total": 26,
-      "avance_pct": 62.5
+      "avance_pct": 62.6
     }
   },
   "total": 7,
@@ -44,28 +44,28 @@
       "regla": "A2",
       "nivel": "media",
       "ambito": "403-1422 REGION LAMBAYEQUE- HOSPITAL REGIONAL LAMBAYEQUE",
-      "mensaje": "Sin nuevo devengado desde el 06/12/2026; quedan S/ 1,197,656 por devengar.",
+      "mensaje": "Sin nuevo devengado desde el 07/12/2026; quedan S/ 1,197,656 por devengar.",
       "saldo_por_devengar": 1197656
     },
     {
       "regla": "A2",
       "nivel": "media",
       "ambito": "200-857 REGION LAMBAYEQUE-TRANSPORTES",
-      "mensaje": "Sin nuevo devengado desde el 06/12/2026; quedan S/ 1,099,566 por devengar.",
+      "mensaje": "Sin nuevo devengado desde el 07/12/2026; quedan S/ 1,099,566 por devengar.",
       "saldo_por_devengar": 1099566
     },
     {
       "regla": "A2",
       "nivel": "media",
       "ambito": "401-1001 REGION LAMBAYEQUE-HOSPITAL REGIONAL DOCENTE LAS MERCEDES- CHICLAYO",
-      "mensaje": "Sin nuevo devengado desde el 06/12/2026; quedan S/ 441,784 por devengar.",
+      "mensaje": "Sin nuevo devengado desde el 07/12/2026; quedan S/ 441,784 por devengar.",
       "saldo_por_devengar": 441784
     },
     {
       "regla": "A5",
       "nivel": "media",
       "ambito": "2578422 MEJORAMIENTO DEL SERVICIO DE EDUCACION SUPERIOR ARTISTICA EN ERNESTO LOPEZ MINDREAU DISTRITO DE CHICLAYO DE LA PROVINCIA DE CHICLAYO DEL DEPARTAMENTO DE LAMBAYEQUE",
-      "mensaje": "Avance 46.7% y sin nuevo devengado desde el 12/11/2026.",
+      "mensaje": "Avance 46.7% y sin nuevo devengado desde el 14/11/2026.",
       "saldo_por_devengar": 1826874
     }
   ]
