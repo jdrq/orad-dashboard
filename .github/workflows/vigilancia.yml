@@ -1,0 +1,40 @@
+# Guardián de la actualización diaria (independiente de cron-job.org).
+# Corre solo 1 vez al día, después de las dos corridas habituales (07:07 y 12:07, hora Lima).
+#   - Si la última actualización verificada tiene más de 8 h: lanza la actualización diaria
+#     (respaldo del disparador externo).
+#   - Si pasan más de 26 h sin verificarse, o estado.json no se puede leer: esta corrida queda
+#     en ROJO y GitHub avisa por correo (antes, si el cron externo se detenía, nadie se enteraba).
+# No modifica datos: solo lee estado.json y, si hace falta, dispara el otro workflow.
+name: Vigilancia de la actualización diaria
+
+on:
+  schedule:
+    - cron: "37 18 * * *"      # 18:37 UTC = 13:37 hora Lima
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: write               # solo para poder lanzar "Actualización diaria MEF"
+
+jobs:
+  vigilar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Revisar la edad de la última actualización verificada
+        id: estado
+        run: python3 scripts/vigilar_estado.py
+
+      - name: Relanzar la actualización diaria (respaldo)
+        if: steps.estado.outputs.accion == 'relanzar' || steps.estado.outputs.accion == 'falla'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run actualizacion-diaria.yml --repo "$GITHUB_REPOSITORY" --ref main
+
+      - name: Marcar en rojo si lleva demasiado sin verificarse
+        if: steps.estado.outputs.accion == 'falla'
+        run: |
+          echo "La actualización diaria lleva demasiado tiempo sin verificarse."
+          exit 1

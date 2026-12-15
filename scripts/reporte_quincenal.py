@@ -23,6 +23,7 @@ import argparse
 import calendar
 import io
 import json
+import os
 import sys
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
@@ -243,6 +244,10 @@ def leer_firma():
     ruta = SALIDA / "datos_firma.json"
     if ruta.exists():
         datos.update(json.loads(ruta.read_text(encoding="utf-8-sig")))
+    for clave, var in (("numero", "ORAD_NUMERO"), ("para", "ORAD_PARA"), ("cargo_para", "ORAD_CARGO_PARA"),
+                       ("de", "ORAD_DE"), ("cargo_de", "ORAD_CARGO_DE")):   # igual que reporte_oficio.py (GitHub Actions)
+        if os.environ.get(var, "").strip():
+            datos[clave] = os.environ[var].strip()
     return datos
 
 
