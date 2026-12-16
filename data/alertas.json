@@ -1,72 +1,58 @@
 {
   "version": 1,
-  "fecha_consulta_mef": "2026-12-14",
-  "avance_pliego_pct": 76.9,
+  "fecha_consulta_mef": "2026-12-16",
+  "avance_pliego_pct": 78.8,
   "ranking_gores": {
     "actual": {
-      "fecha": "2026-12-14",
+      "fecha": "2026-12-16",
       "puesto": 16,
       "total": 26,
-      "avance_pct": 76.9
+      "avance_pct": 78.8
     },
     "anterior": {
-      "fecha": "2026-11-14",
+      "fecha": "2026-11-16",
       "puesto": 20,
       "total": 26,
       "avance_pct": 62.6
     }
   },
-  "total": 7,
-  "altas": 3,
+  "total": 5,
+  "altas": 2,
   "alertas": [
     {
       "regla": "A1",
       "nivel": "alta",
       "ambito": "402-1002 REGION LAMBAYEQUE-HOSPITAL BELEN - LAMBAYEQUE",
-      "mensaje": "Avance 65.9%, 11.0 puntos por debajo del Pliego (76.9%).",
+      "mensaje": "Avance 65.9%, 12.9 puntos por debajo del Pliego (78.8%).",
       "saldo_por_devengar": 3325496
     },
     {
       "regla": "A1",
       "nivel": "alta",
       "ambito": "304-1697 GOB. REG. DPTO. LAMBAYEQUE - GERENCIA REGIONAL DE EDUCACIÓN LAMBAYEQUE",
-      "mensaje": "Avance 55.8%, 21.1 puntos por debajo del Pliego (76.9%).",
-      "saldo_por_devengar": 70800
+      "mensaje": "Avance 58.4%, 20.4 puntos por debajo del Pliego (78.8%).",
+      "saldo_por_devengar": 66550
     },
     {
-      "regla": "A4",
-      "nivel": "alta",
-      "ambito": "2685086 CREACION DEL SERVICIO DE PRACTICA DEPORTIVA Y/O RECREATIVA EN LA HABILITACION URBANA MUNICIPAL DISTRITO DE LA VICTORIA DE LA PROVINCIA DE CHICLAYO DEL DEPARTAMENTO DE LAMBAYEQUE",
-      "mensaje": "PIM S/ 1,387,707 sin ningún devengado.",
-      "saldo_por_devengar": 1387707
+      "regla": "A1",
+      "nivel": "media",
+      "ambito": "100-856 REGION LAMBAYEQUE-AGRICULTURA",
+      "mensaje": "Avance 73.6%, 5.2 puntos por debajo del Pliego (78.8%).",
+      "saldo_por_devengar": 12448398
     },
     {
       "regla": "A2",
       "nivel": "media",
       "ambito": "403-1422 REGION LAMBAYEQUE- HOSPITAL REGIONAL LAMBAYEQUE",
-      "mensaje": "Sin nuevo devengado desde el 07/12/2026; quedan S/ 1,197,656 por devengar.",
+      "mensaje": "Sin nuevo devengado desde el 09/12/2026; quedan S/ 1,197,656 por devengar.",
       "saldo_por_devengar": 1197656
     },
     {
       "regla": "A2",
       "nivel": "media",
-      "ambito": "200-857 REGION LAMBAYEQUE-TRANSPORTES",
-      "mensaje": "Sin nuevo devengado desde el 07/12/2026; quedan S/ 1,099,566 por devengar.",
-      "saldo_por_devengar": 1099566
-    },
-    {
-      "regla": "A2",
-      "nivel": "media",
       "ambito": "401-1001 REGION LAMBAYEQUE-HOSPITAL REGIONAL DOCENTE LAS MERCEDES- CHICLAYO",
-      "mensaje": "Sin nuevo devengado desde el 07/12/2026; quedan S/ 441,784 por devengar.",
+      "mensaje": "Sin nuevo devengado desde el 09/12/2026; quedan S/ 441,784 por devengar.",
       "saldo_por_devengar": 441784
-    },
-    {
-      "regla": "A5",
-      "nivel": "media",
-      "ambito": "2578422 MEJORAMIENTO DEL SERVICIO DE EDUCACION SUPERIOR ARTISTICA EN ERNESTO LOPEZ MINDREAU DISTRITO DE CHICLAYO DE LA PROVINCIA DE CHICLAYO DEL DEPARTAMENTO DE LAMBAYEQUE",
-      "mensaje": "Avance 46.7% y sin nuevo devengado desde el 14/11/2026.",
-      "saldo_por_devengar": 1826874
     }
   ]
 }
