@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "actualizado": "2026-12-16T07:13:31-05:00",
-  "fecha_consulta_mef": "2026-12-16",
+  "actualizado": "2026-12-17T07:17:01-05:00",
+  "fecha_consulta_mef": "2026-12-17",
   "archivos": {
     "esperados": 17,
     "validos": 17
@@ -17,27 +17,17 @@
   "calidad": {
     "revisados": 963,
     "alertas": 1,
-    "avisos": 2,
+    "avisos": 0,
     "detalle": [
       {
         "id": "C01",
         "severidad": "alerta",
-        "mensaje": "munis_emergencia.xls · 140113-301224: MUNICIPALIDAD DISTRITAL DE REQUE: Compromiso > Certificación"
-      },
-      {
-        "id": "C09",
-        "severidad": "aviso",
-        "mensaje": "El PIM del Pliego cambió -13,167,007 desde el 2026-12-14 (S/ 750,540,628 → S/ 737,373,621)."
-      },
-      {
-        "id": "C10",
-        "severidad": "aviso",
-        "mensaje": "Pasaron 2 días entre la consulta del 2026-12-14 y la del 2026-12-16: faltan registros intermedios."
+        "mensaje": "munis_emergencia.xls · 140301-301238: MUNICIPALIDAD PROVINCIAL DE LAMBAYEQUE: Girado > Devengado"
       }
     ],
     "notas": []
   },
   "origen": "github-actions",
-  "corrida": "53",
-  "commit_datos": "e699ce8"
+  "corrida": "54",
+  "commit_datos": "b59854c"
 }
