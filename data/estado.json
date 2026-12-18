@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "actualizado": "2026-12-17T07:17:01-05:00",
-  "fecha_consulta_mef": "2026-12-17",
+  "actualizado": "2026-12-18T07:13:30-05:00",
+  "fecha_consulta_mef": "2026-12-18",
   "archivos": {
     "esperados": 17,
     "validos": 17
@@ -16,18 +16,18 @@
   },
   "calidad": {
     "revisados": 963,
-    "alertas": 1,
-    "avisos": 0,
+    "alertas": 0,
+    "avisos": 1,
     "detalle": [
       {
-        "id": "C01",
-        "severidad": "alerta",
-        "mensaje": "munis_emergencia.xls · 140301-301238: MUNICIPALIDAD PROVINCIAL DE LAMBAYEQUE: Girado > Devengado"
+        "id": "C09",
+        "severidad": "aviso",
+        "mensaje": "El PIM del Pliego cambió -313,784 desde el 2026-12-17 (S/ 737,373,621 → S/ 737,059,837)."
       }
     ],
     "notas": []
   },
   "origen": "github-actions",
-  "corrida": "54",
-  "commit_datos": "b59854c"
+  "corrida": "55",
+  "commit_datos": "2c0c35e"
 }
