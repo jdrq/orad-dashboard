@@ -1,14 +1,15 @@
-# Alertas de ejecución — consulta MEF 18/12/2026
+# Alertas de ejecución — consulta MEF 20/12/2026
 
-Avance del Pliego 452 (solo proyectos): **79.3%** · 2 alertas (1 de nivel alto).
+Avance del Pliego 452 (solo proyectos): **81.4%** · 3 alertas (1 de nivel alto).
 
-Puesto entre gobiernos regionales por avance: **14 de 26** (el 18/11/2026: 20).
+Puesto entre gobiernos regionales por avance: **14 de 26** (el 20/11/2026: 20).
 
-## A1 · Unidades ejecutoras por debajo del avance del Pliego (2)
+## A1 · Unidades ejecutoras por debajo del avance del Pliego (3)
 
 | Nivel | Ámbito | Detalle |
 |---|---|---|
-| alta | 402-1002 REGION LAMBAYEQUE-HOSPITAL BELEN - LAMBAYEQUE | Avance 65.9%, 13.4 puntos por debajo del Pliego (79.3%). |
-| media | 100-856 REGION LAMBAYEQUE-AGRICULTURA | Avance 74.1%, 5.2 puntos por debajo del Pliego (79.3%). |
+| alta | 402-1002 REGION LAMBAYEQUE-HOSPITAL BELEN - LAMBAYEQUE | Avance 66.0%, 15.4 puntos por debajo del Pliego (81.4%). |
+| media | 002-1133 REGION LAMBAYEQUE - PROY. ESP. OLMOS TINAJONES | Avance 74.5%, 6.9 puntos por debajo del Pliego (81.4%). |
+| media | 100-856 REGION LAMBAYEQUE-AGRICULTURA | Avance 74.6%, 6.8 puntos por debajo del Pliego (81.4%). |
 
 _Umbrales propuestos, pendientes de validar con la jefatura (ver scripts/alertas.py)._

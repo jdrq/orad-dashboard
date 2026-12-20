@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "actualizado": "2026-12-18T07:13:30-05:00",
-  "fecha_consulta_mef": "2026-12-18",
+  "actualizado": "2026-12-20T07:08:47-05:00",
+  "fecha_consulta_mef": "2026-12-20",
   "archivos": {
     "esperados": 17,
     "validos": 17
@@ -17,17 +17,22 @@
   "calidad": {
     "revisados": 963,
     "alertas": 0,
-    "avisos": 1,
+    "avisos": 2,
     "detalle": [
       {
         "id": "C09",
         "severidad": "aviso",
-        "mensaje": "El PIM del Pliego cambió -313,784 desde el 2026-12-17 (S/ 737,373,621 → S/ 737,059,837)."
+        "mensaje": "El PIM del Pliego cambió -368,329 desde el 2026-12-18 (S/ 737,059,837 → S/ 736,691,508)."
+      },
+      {
+        "id": "C10",
+        "severidad": "aviso",
+        "mensaje": "Pasaron 2 días entre la consulta del 2026-12-18 y la del 2026-12-20: faltan registros intermedios."
       }
     ],
     "notas": []
   },
   "origen": "github-actions",
-  "corrida": "55",
-  "commit_datos": "2c0c35e"
+  "corrida": "57",
+  "commit_datos": "5eb12eb"
 }

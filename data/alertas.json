@@ -1,37 +1,44 @@
 {
   "version": 1,
-  "fecha_consulta_mef": "2026-12-18",
-  "avance_pliego_pct": 79.3,
+  "fecha_consulta_mef": "2026-12-20",
+  "avance_pliego_pct": 81.4,
   "ranking_gores": {
     "actual": {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-20",
       "puesto": 14,
       "total": 26,
-      "avance_pct": 79.3
+      "avance_pct": 81.4
     },
     "anterior": {
-      "fecha": "2026-11-18",
+      "fecha": "2026-11-20",
       "puesto": 20,
       "total": 26,
-      "avance_pct": 64.5
+      "avance_pct": 65.2
     }
   },
-  "total": 2,
+  "total": 3,
   "altas": 1,
   "alertas": [
     {
       "regla": "A1",
       "nivel": "alta",
       "ambito": "402-1002 REGION LAMBAYEQUE-HOSPITAL BELEN - LAMBAYEQUE",
-      "mensaje": "Avance 65.9%, 13.4 puntos por debajo del Pliego (79.3%).",
-      "saldo_por_devengar": 3325496
+      "mensaje": "Avance 66.0%, 15.4 puntos por debajo del Pliego (81.4%).",
+      "saldo_por_devengar": 3323496
+    },
+    {
+      "regla": "A1",
+      "nivel": "media",
+      "ambito": "002-1133 REGION LAMBAYEQUE - PROY. ESP. OLMOS TINAJONES",
+      "mensaje": "Avance 74.5%, 6.9 puntos por debajo del Pliego (81.4%).",
+      "saldo_por_devengar": 55578843
     },
     {
       "regla": "A1",
       "nivel": "media",
       "ambito": "100-856 REGION LAMBAYEQUE-AGRICULTURA",
-      "mensaje": "Avance 74.1%, 5.2 puntos por debajo del Pliego (79.3%).",
-      "saldo_por_devengar": 12181655
+      "mensaje": "Avance 74.6%, 6.8 puntos por debajo del Pliego (81.4%).",
+      "saldo_por_devengar": 11979836
     }
   ]
 }
