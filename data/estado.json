@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "actualizado": "2026-12-21T07:08:34-05:00",
-  "fecha_consulta_mef": "2026-12-21",
+  "actualizado": "2026-12-22T07:08:50-05:00",
+  "fecha_consulta_mef": "2026-12-22",
   "archivos": {
     "esperados": 17,
     "validos": 17
@@ -16,12 +16,23 @@
   },
   "calidad": {
     "revisados": 963,
-    "alertas": 0,
-    "avisos": 0,
-    "detalle": [],
+    "alertas": 1,
+    "avisos": 1,
+    "detalle": [
+      {
+        "id": "C01",
+        "severidad": "alerta",
+        "mensaje": "munis_emergencia.xls · 140116-301227: MUNICIPALIDAD DISTRITAL DE CAYALTI: Compromiso > Certificación"
+      },
+      {
+        "id": "C09",
+        "severidad": "aviso",
+        "mensaje": "El PIM del Pliego cambió -379,890 desde el 2026-12-21 (S/ 736,691,508 → S/ 736,311,618)."
+      }
+    ],
     "notas": []
   },
   "origen": "github-actions",
-  "corrida": "58",
-  "commit_datos": "551a04c"
+  "corrida": "59",
+  "commit_datos": "91fc207"
 }

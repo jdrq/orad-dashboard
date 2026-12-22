@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "fecha_consulta_mef": "2026-12-21",
-  "avance_pliego_pct": 81.4,
+  "fecha_consulta_mef": "2026-12-22",
+  "avance_pliego_pct": 81.8,
   "ranking_gores": {
     "actual": {
-      "fecha": "2026-12-21",
-      "puesto": 14,
+      "fecha": "2026-12-22",
+      "puesto": 15,
       "total": 26,
-      "avance_pct": 81.4
+      "avance_pct": 81.8
     },
     "anterior": {
-      "fecha": "2026-11-21",
+      "fecha": "2026-11-22",
       "puesto": 20,
       "total": 26,
       "avance_pct": 65.6
@@ -23,28 +23,28 @@
       "regla": "A1",
       "nivel": "alta",
       "ambito": "402-1002 REGION LAMBAYEQUE-HOSPITAL BELEN - LAMBAYEQUE",
-      "mensaje": "Avance 66.0%, 15.4 puntos por debajo del Pliego (81.4%).",
+      "mensaje": "Avance 66.0%, 15.8 puntos por debajo del Pliego (81.8%).",
       "saldo_por_devengar": 3323496
     },
     {
       "regla": "A1",
       "nivel": "media",
       "ambito": "002-1133 REGION LAMBAYEQUE - PROY. ESP. OLMOS TINAJONES",
-      "mensaje": "Avance 74.5%, 6.9 puntos por debajo del Pliego (81.4%).",
-      "saldo_por_devengar": 55578843
+      "mensaje": "Avance 75.2%, 6.6 puntos por debajo del Pliego (81.8%).",
+      "saldo_por_devengar": 54031318
     },
     {
       "regla": "A1",
       "nivel": "media",
       "ambito": "100-856 REGION LAMBAYEQUE-AGRICULTURA",
-      "mensaje": "Avance 74.6%, 6.8 puntos por debajo del Pliego (81.4%).",
-      "saldo_por_devengar": 11979836
+      "mensaje": "Avance 75.2%, 6.6 puntos por debajo del Pliego (81.8%).",
+      "saldo_por_devengar": 11599946
     },
     {
       "regla": "A5",
       "nivel": "media",
       "ambito": "2664837 MEJORAMIENTO Y AMPLIACION DE LOS SERVICIOS TURISTICOS PUBLICOS EN RECURSOS TURISTICOS EN EL MALECON TURISTICO SANTA ROSA DISTRITO DE SANTA ROSA DE LA PROVINCIA DE CHICLAYO DEL DEPARTAMENTO DE LAMBAYEQUE",
-      "mensaje": "Avance 1.5% y sin nuevo devengado desde el 21/11/2026.",
+      "mensaje": "Avance 1.5% y sin nuevo devengado desde el 22/11/2026.",
       "saldo_por_devengar": 13995708
     }
   ]
