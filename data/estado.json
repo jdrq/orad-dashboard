@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "actualizado": "2026-12-22T07:08:50-05:00",
-  "fecha_consulta_mef": "2026-12-22",
+  "actualizado": "2026-12-23T07:08:36-05:00",
+  "fecha_consulta_mef": "2026-12-23",
   "archivos": {
     "esperados": 17,
     "validos": 17
@@ -16,23 +16,28 @@
   },
   "calidad": {
     "revisados": 963,
-    "alertas": 1,
-    "avisos": 1,
+    "alertas": 3,
+    "avisos": 0,
     "detalle": [
+      {
+        "id": "C01",
+        "severidad": "alerta",
+        "mensaje": "munis_emergencia.xls · 140115-301226: MUNICIPALIDAD DISTRITAL DE ZAÑA: Compromiso > Certificación"
+      },
       {
         "id": "C01",
         "severidad": "alerta",
         "mensaje": "munis_emergencia.xls · 140116-301227: MUNICIPALIDAD DISTRITAL DE CAYALTI: Compromiso > Certificación"
       },
       {
-        "id": "C09",
-        "severidad": "aviso",
-        "mensaje": "El PIM del Pliego cambió -379,890 desde el 2026-12-21 (S/ 736,691,508 → S/ 736,311,618)."
+        "id": "C01",
+        "severidad": "alerta",
+        "mensaje": "munis_emergencia.xls · 140304-301241: MUNICIPALIDAD DISTRITAL DE JAYANCA: Compromiso > Certificación"
       }
     ],
     "notas": []
   },
   "origen": "github-actions",
-  "corrida": "59",
-  "commit_datos": "91fc207"
+  "corrida": "60",
+  "commit_datos": "3de6a6d"
 }
