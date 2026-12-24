@@ -27,7 +27,7 @@
    "mes": 3,
    "certificacion": 33522914,
    "compromiso_anual": 27006105,
-   "atencion_mensual": 37505599,
+   "atencion_mensual": 37500599,
    "devengado": 46356317,
    "girado": 42120786,
    "pim": null,
@@ -87,7 +87,7 @@
    "mes": 9,
    "certificacion": 59905019,
    "compromiso_anual": 11707630,
-   "atencion_mensual": 48898038,
+   "atencion_mensual": 48943244,
    "devengado": 44210646,
    "girado": 46120488,
    "pim": 807879992.0,
@@ -114,7 +114,7 @@
    "pim_origen": "consulta del 30/11/2026 (referencial)"
   }
  ],
- "fecha_consulta": "2026-12-23",
+ "fecha_consulta": "2026-12-24",
  "sede_central": [
   {
    "mes": 1,

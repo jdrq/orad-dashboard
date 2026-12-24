@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "actualizado": "2026-12-23T07:08:36-05:00",
-  "fecha_consulta_mef": "2026-12-23",
+  "actualizado": "2026-12-24T07:08:09-05:00",
+  "fecha_consulta_mef": "2026-12-24",
   "archivos": {
     "esperados": 17,
     "validos": 17
@@ -16,8 +16,8 @@
   },
   "calidad": {
     "revisados": 963,
-    "alertas": 3,
-    "avisos": 0,
+    "alertas": 4,
+    "avisos": 1,
     "detalle": [
       {
         "id": "C01",
@@ -27,17 +27,27 @@
       {
         "id": "C01",
         "severidad": "alerta",
-        "mensaje": "munis_emergencia.xls · 140116-301227: MUNICIPALIDAD DISTRITAL DE CAYALTI: Compromiso > Certificación"
+        "mensaje": "munis_emergencia.xls · 140119-301230: MUNICIPALIDAD DISTRITAL DE PUCALA: Compromiso > Certificación"
       },
       {
         "id": "C01",
         "severidad": "alerta",
-        "mensaje": "munis_emergencia.xls · 140304-301241: MUNICIPALIDAD DISTRITAL DE JAYANCA: Compromiso > Certificación"
+        "mensaje": "munis_emergencia.xls · 140201-301232: MUNICIPALIDAD PROVINCIAL DE FERREÑAFE: Compromiso > Certificación"
+      },
+      {
+        "id": "C01",
+        "severidad": "alerta",
+        "mensaje": "munis_emergencia.xls · 140205-301236: MUNICIPALIDAD DISTRITAL DE PITIPO: Compromiso > Certificación"
+      },
+      {
+        "id": "C09",
+        "severidad": "aviso",
+        "mensaje": "El PIM del Pliego cambió -493,167 desde el 2026-12-23 (S/ 736,311,618 → S/ 735,818,451)."
       }
     ],
     "notas": []
   },
   "origen": "github-actions",
-  "corrida": "60",
-  "commit_datos": "3de6a6d"
+  "corrida": "61",
+  "commit_datos": "0fbe26d"
 }
