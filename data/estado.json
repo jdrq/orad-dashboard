@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "actualizado": "2026-12-24T07:08:09-05:00",
-  "fecha_consulta_mef": "2026-12-24",
+  "actualizado": "2026-12-25T07:09:20-05:00",
+  "fecha_consulta_mef": "2026-12-25",
   "archivos": {
     "esperados": 17,
     "validos": 17
@@ -16,38 +16,23 @@
   },
   "calidad": {
     "revisados": 963,
-    "alertas": 4,
-    "avisos": 1,
+    "alertas": 2,
+    "avisos": 0,
     "detalle": [
       {
         "id": "C01",
         "severidad": "alerta",
-        "mensaje": "munis_emergencia.xls · 140115-301226: MUNICIPALIDAD DISTRITAL DE ZAÑA: Compromiso > Certificación"
+        "mensaje": "munis_emergencia.xls · 140116-301227: MUNICIPALIDAD DISTRITAL DE CAYALTI: Compromiso > Certificación"
       },
       {
-        "id": "C01",
+        "id": "C03",
         "severidad": "alerta",
-        "mensaje": "munis_emergencia.xls · 140119-301230: MUNICIPALIDAD DISTRITAL DE PUCALA: Compromiso > Certificación"
-      },
-      {
-        "id": "C01",
-        "severidad": "alerta",
-        "mensaje": "munis_emergencia.xls · 140201-301232: MUNICIPALIDAD PROVINCIAL DE FERREÑAFE: Compromiso > Certificación"
-      },
-      {
-        "id": "C01",
-        "severidad": "alerta",
-        "mensaje": "munis_emergencia.xls · 140205-301236: MUNICIPALIDAD DISTRITAL DE PITIPO: Compromiso > Certificación"
-      },
-      {
-        "id": "C09",
-        "severidad": "aviso",
-        "mensaje": "El PIM del Pliego cambió -493,167 desde el 2026-12-23 (S/ 736,311,618 → S/ 735,818,451)."
+        "mensaje": "proyectos_sede_central.xls: la suma de 239 filas (Devengado S/ 365,451,033) no cuadra con «Unidad Ejecutora 001-855: REGION LA» (S/ 365,451,027); diferencia +6"
       }
     ],
     "notas": []
   },
   "origen": "github-actions",
-  "corrida": "61",
-  "commit_datos": "0fbe26d"
+  "corrida": "62",
+  "commit_datos": "ecd6ba6"
 }
