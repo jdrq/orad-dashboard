@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "fecha_consulta_mef": "2026-12-25",
+  "fecha_consulta_mef": "2026-12-26",
   "avance_pliego_pct": 84.9,
   "ranking_gores": {
     "actual": {
-      "fecha": "2026-12-25",
+      "fecha": "2026-12-26",
       "puesto": 15,
       "total": 26,
       "avance_pct": 84.9
     },
     "anterior": {
-      "fecha": "2026-11-25",
-      "puesto": 20,
+      "fecha": "2026-11-26",
+      "puesto": 19,
       "total": 26,
-      "avance_pct": 67.0
+      "avance_pct": 68.4
     }
   },
   "total": 3,
@@ -37,7 +37,7 @@
       "regla": "A5",
       "nivel": "media",
       "ambito": "2664837 MEJORAMIENTO Y AMPLIACION DE LOS SERVICIOS TURISTICOS PUBLICOS EN RECURSOS TURISTICOS EN EL MALECON TURISTICO SANTA ROSA DISTRITO DE SANTA ROSA DE LA PROVINCIA DE CHICLAYO DEL DEPARTAMENTO DE LAMBAYEQUE",
-      "mensaje": "Avance 1.5% y sin nuevo devengado desde el 25/11/2026.",
+      "mensaje": "Avance 1.5% y sin nuevo devengado desde el 26/11/2026.",
       "saldo_por_devengar": 13995708
     }
   ]

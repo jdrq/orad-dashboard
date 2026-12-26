@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "actualizado": "2026-12-25T07:09:20-05:00",
-  "fecha_consulta_mef": "2026-12-25",
+  "actualizado": "2026-12-26T07:08:29-05:00",
+  "fecha_consulta_mef": "2026-12-26",
   "archivos": {
     "esperados": 17,
     "validos": 17
@@ -22,7 +22,7 @@
       {
         "id": "C01",
         "severidad": "alerta",
-        "mensaje": "munis_emergencia.xls · 140116-301227: MUNICIPALIDAD DISTRITAL DE CAYALTI: Compromiso > Certificación"
+        "mensaje": "munis_emergencia.xls · 140302-301239: MUNICIPALIDAD DISTRITAL DE CHOCHOPE: Compromiso > Certificación"
       },
       {
         "id": "C03",
@@ -33,6 +33,6 @@
     "notas": []
   },
   "origen": "github-actions",
-  "corrida": "62",
-  "commit_datos": "ecd6ba6"
+  "corrida": "63",
+  "commit_datos": "eeec665"
 }

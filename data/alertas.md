@@ -1,8 +1,8 @@
-# Alertas de ejecución — consulta MEF 25/12/2026
+# Alertas de ejecución — consulta MEF 26/12/2026
 
 Avance del Pliego 452 (solo proyectos): **84.9%** · 3 alertas (0 de nivel alto).
 
-Puesto entre gobiernos regionales por avance: **15 de 26** (el 25/11/2026: 20).
+Puesto entre gobiernos regionales por avance: **15 de 26** (el 26/11/2026: 19).
 
 ## A1 · Unidades ejecutoras por debajo del avance del Pliego (1)
 
@@ -20,6 +20,6 @@ Puesto entre gobiernos regionales por avance: **15 de 26** (el 25/11/2026: 20).
 
 | Nivel | Ámbito | Detalle |
 |---|---|---|
-| media | 2664837 MEJORAMIENTO Y AMPLIACION DE LOS SERVICIOS TURISTICOS PUBLICOS EN RECURSOS TURISTICOS EN EL MALECON TURISTICO SANTA ROSA DISTRITO DE SANTA ROSA DE LA PROVINCIA DE CHICLAYO DEL DEPARTAMENTO DE LAMBAYEQUE | Avance 1.5% y sin nuevo devengado desde el 25/11/2026. |
+| media | 2664837 MEJORAMIENTO Y AMPLIACION DE LOS SERVICIOS TURISTICOS PUBLICOS EN RECURSOS TURISTICOS EN EL MALECON TURISTICO SANTA ROSA DISTRITO DE SANTA ROSA DE LA PROVINCIA DE CHICLAYO DEL DEPARTAMENTO DE LAMBAYEQUE | Avance 1.5% y sin nuevo devengado desde el 26/11/2026. |
 
 _Umbrales propuestos, pendientes de validar con la jefatura (ver scripts/alertas.py)._
