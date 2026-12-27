@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "fecha_consulta_mef": "2026-12-26",
-  "avance_pliego_pct": 84.9,
+  "fecha_consulta_mef": "2026-12-27",
+  "avance_pliego_pct": 85.1,
   "ranking_gores": {
     "actual": {
-      "fecha": "2026-12-26",
-      "puesto": 15,
+      "fecha": "2026-12-27",
+      "puesto": 16,
       "total": 26,
-      "avance_pct": 84.9
+      "avance_pct": 85.1
     },
     "anterior": {
-      "fecha": "2026-11-26",
+      "fecha": "2026-11-27",
       "puesto": 19,
       "total": 26,
-      "avance_pct": 68.4
+      "avance_pct": 69.2
     }
   },
   "total": 3,
@@ -23,21 +23,21 @@
       "regla": "A1",
       "nivel": "media",
       "ambito": "100-856 REGION LAMBAYEQUE-AGRICULTURA",
-      "mensaje": "Avance 78.8%, 6.1 puntos por debajo del Pliego (84.9%).",
+      "mensaje": "Avance 78.8%, 6.3 puntos por debajo del Pliego (85.1%).",
       "saldo_por_devengar": 9915077
     },
     {
       "regla": "A2",
       "nivel": "media",
       "ambito": "004-1496 GOB. REG. LAMBAYEQUE- AUTORIDAD PORTUARIA REGIONAL LAMBAYEQUE",
-      "mensaje": "Sin nuevo devengado desde el 18/12/2026; quedan S/ 1,420 por devengar.",
+      "mensaje": "Sin nuevo devengado desde el 20/12/2026; quedan S/ 1,420 por devengar.",
       "saldo_por_devengar": 1420
     },
     {
       "regla": "A5",
       "nivel": "media",
       "ambito": "2664837 MEJORAMIENTO Y AMPLIACION DE LOS SERVICIOS TURISTICOS PUBLICOS EN RECURSOS TURISTICOS EN EL MALECON TURISTICO SANTA ROSA DISTRITO DE SANTA ROSA DE LA PROVINCIA DE CHICLAYO DEL DEPARTAMENTO DE LAMBAYEQUE",
-      "mensaje": "Avance 1.5% y sin nuevo devengado desde el 26/11/2026.",
+      "mensaje": "Avance 1.5% y sin nuevo devengado desde el 27/11/2026.",
       "saldo_por_devengar": 13995708
     }
   ]

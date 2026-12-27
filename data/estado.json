@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "actualizado": "2026-12-26T07:08:29-05:00",
-  "fecha_consulta_mef": "2026-12-26",
+  "actualizado": "2026-12-27T07:09:10-05:00",
+  "fecha_consulta_mef": "2026-12-27",
   "archivos": {
     "esperados": 17,
     "validos": 17
@@ -16,23 +16,12 @@
   },
   "calidad": {
     "revisados": 963,
-    "alertas": 2,
+    "alertas": 0,
     "avisos": 0,
-    "detalle": [
-      {
-        "id": "C01",
-        "severidad": "alerta",
-        "mensaje": "munis_emergencia.xls · 140302-301239: MUNICIPALIDAD DISTRITAL DE CHOCHOPE: Compromiso > Certificación"
-      },
-      {
-        "id": "C03",
-        "severidad": "alerta",
-        "mensaje": "proyectos_sede_central.xls: la suma de 239 filas (Devengado S/ 365,451,033) no cuadra con «Unidad Ejecutora 001-855: REGION LA» (S/ 365,451,027); diferencia +6"
-      }
-    ],
+    "detalle": [],
     "notas": []
   },
   "origen": "github-actions",
-  "corrida": "63",
-  "commit_datos": "eeec665"
+  "corrida": "64",
+  "commit_datos": "471dece"
 }
