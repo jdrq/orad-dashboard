@@ -14,9 +14,18 @@
 #   1T_2025.xls, 2T_2025.xls
 #
 # NOTA 2026: Se inyecta automáticamente desde data/ejecucion.json
+#
+# ⚠️  SCRIPT OBSOLETO (revisión del 03/12/2026) — NO USAR PARA REGENERAR EL JSON.
+#   1. data/ejecucion.json ya no existe: el semestre 2026 vive en data/semestre1_2026.json.
+#   2. Los archivos trimestrales se movieron a xls/historico/TRIMESTRES/ (aquí se buscan en
+#      xls/historico/, así que no encuentra nada y escribiría un JSON con ceros).
+#   3. El data/historico_semestral.json actual tiene campos que este script ya no produce
+#      (pim, dev_pct, cert_pct, ranking_dev_sol, ranking_dev_pct, ranking_cert_pct, prom_*).
+# Por eso, sin --forzar, el script se niega a correr y NO toca data/historico_semestral.json.
+# Si alguna vez hay que regenerarlo, primero se actualiza este script (ver README).
 # =============================================================================
 
-import os, re, json
+import os, re, json, sys
 from datetime import datetime
 from bs4 import BeautifulSoup
 
@@ -175,6 +184,11 @@ def inyectar_2026():
 # ======================== MAIN ========================
 
 def main():
+    if "--forzar" not in sys.argv:
+        raise SystemExit(
+            "convertir_semestral.py está OBSOLETO y sobrescribiría data/historico_semestral.json "
+            "con datos incompletos (ver el encabezado del archivo). No se hizo ningún cambio.\n"
+            "Si de verdad lo necesitas: python scripts/convertir_semestral.py --forzar")
     print("=" * 60)
     print("  ORAD — Generador de Histórico Semestral")
     print(f"  Fecha: {datetime.today().strftime('%d/%m/%Y %H:%M')}")
