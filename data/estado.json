@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "actualizado": "2026-12-29T07:09:08-05:00",
-  "fecha_consulta_mef": "2026-12-29",
+  "actualizado": "2026-12-30T07:08:39-05:00",
+  "fecha_consulta_mef": "2026-12-30",
   "archivos": {
     "esperados": 17,
     "validos": 17
@@ -16,13 +16,13 @@
   },
   "calidad": {
     "revisados": 963,
-    "alertas": 3,
-    "avisos": 0,
+    "alertas": 8,
+    "avisos": 1,
     "detalle": [
       {
         "id": "C01",
         "severidad": "alerta",
-        "mensaje": "munis_emergencia.xls · 140103-301214: MUNICIPALIDAD DISTRITAL DE ETEN: Compromiso > Certificación"
+        "mensaje": "funciones_pliego.xls · 18: SANEAMIENTO: Compromiso > Certificación"
       },
       {
         "id": "C01",
@@ -32,12 +32,42 @@
       {
         "id": "C01",
         "severidad": "alerta",
-        "mensaje": "munis_emergencia.xls · 140312-301249: MUNICIPALIDAD DISTRITAL DE TUCUME: Compromiso > Certificación"
+        "mensaje": "nacional_gores.xls · 444: GOBIERNO REGIONAL DEL DEPARTAMENTO DE AYACUCHO: Compromiso > Certificación"
+      },
+      {
+        "id": "C01",
+        "severidad": "alerta",
+        "mensaje": "nacional_gores.xls · 460: GOBIERNO REGIONAL DEL DEPARTAMENTO DE TACNA: Compromiso > Certificación"
+      },
+      {
+        "id": "C01",
+        "severidad": "alerta",
+        "mensaje": "proyectos_sede_central.xls · 2539922: MEJORAMIENTO DE LOS SERVICIOS DE AGUA POTABLE : Compromiso > Certificación"
+      },
+      {
+        "id": "C01",
+        "severidad": "alerta",
+        "mensaje": "proyectos_sede_central.xls · 2558508: MEJORAMIENTO DE LOS SERVICIOS DE AGUA POTABLE : Compromiso > Certificación"
+      },
+      {
+        "id": "C01",
+        "severidad": "alerta",
+        "mensaje": "proyectos_sede_central.xls · 2561992: MEJORAMIENTO DEL SERVICIO DE TRANSITABILIDAD V: Compromiso > Certificación"
+      },
+      {
+        "id": "C01",
+        "severidad": "alerta",
+        "mensaje": "proyectos_sede_central.xls · 2722730: CONSTRUCCION DE SUJECION DE LA CABINA AL CABLE: Compromiso > Certificación"
+      },
+      {
+        "id": "C09",
+        "severidad": "aviso",
+        "mensaje": "El PIM del Pliego cambió -873,876 desde el 2026-12-29 (S/ 735,818,451 → S/ 734,944,575)."
       }
     ],
     "notas": []
   },
   "origen": "github-actions",
-  "corrida": "66",
-  "commit_datos": "22815b5"
+  "corrida": "67",
+  "commit_datos": "14f7e07"
 }
