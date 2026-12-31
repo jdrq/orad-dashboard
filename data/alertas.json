@@ -1,50 +1,50 @@
 {
   "version": 1,
-  "fecha_consulta_mef": "2026-12-30",
-  "avance_pliego_pct": 87.4,
+  "fecha_consulta_mef": "2026-12-31",
+  "avance_pliego_pct": 89.8,
   "ranking_gores": {
     "actual": {
-      "fecha": "2026-12-30",
-      "puesto": 15,
+      "fecha": "2026-12-31",
+      "puesto": 14,
       "total": 26,
-      "avance_pct": 87.4
+      "avance_pct": 89.8
     },
     "anterior": {
-      "fecha": "2026-11-30",
+      "fecha": "2026-12-01",
       "puesto": 19,
       "total": 26,
-      "avance_pct": 70.3
+      "avance_pct": 71.0
     }
   },
   "total": 4,
   "altas": 0,
   "alertas": [
     {
+      "regla": "A1",
+      "nivel": "media",
+      "ambito": "100-856 REGION LAMBAYEQUE-AGRICULTURA",
+      "mensaje": "Avance 83.7%, 6.1 puntos por debajo del Pliego (89.8%).",
+      "saldo_por_devengar": 7475110
+    },
+    {
       "regla": "A2",
       "nivel": "media",
       "ambito": "200-857 REGION LAMBAYEQUE-TRANSPORTES",
-      "mensaje": "Sin nuevo devengado desde el 23/12/2026; quedan S/ 83,558 por devengar.",
+      "mensaje": "Sin nuevo devengado desde el 24/12/2026; quedan S/ 83,558 por devengar.",
       "saldo_por_devengar": 83558
     },
     {
       "regla": "A2",
       "nivel": "media",
       "ambito": "401-1001 REGION LAMBAYEQUE-HOSPITAL REGIONAL DOCENTE LAS MERCEDES- CHICLAYO",
-      "mensaje": "Sin nuevo devengado desde el 23/12/2026; quedan S/ 39,584 por devengar.",
+      "mensaje": "Sin nuevo devengado desde el 24/12/2026; quedan S/ 39,584 por devengar.",
       "saldo_por_devengar": 39584
-    },
-    {
-      "regla": "A2",
-      "nivel": "media",
-      "ambito": "004-1496 GOB. REG. LAMBAYEQUE- AUTORIDAD PORTUARIA REGIONAL LAMBAYEQUE",
-      "mensaje": "Sin nuevo devengado desde el 23/12/2026; quedan S/ 1,420 por devengar.",
-      "saldo_por_devengar": 1420
     },
     {
       "regla": "A5",
       "nivel": "media",
       "ambito": "2664837 MEJORAMIENTO Y AMPLIACION DE LOS SERVICIOS TURISTICOS PUBLICOS EN RECURSOS TURISTICOS EN EL MALECON TURISTICO SANTA ROSA DISTRITO DE SANTA ROSA DE LA PROVINCIA DE CHICLAYO DEL DEPARTAMENTO DE LAMBAYEQUE",
-      "mensaje": "Avance 1.5% y sin nuevo devengado desde el 30/11/2026.",
+      "mensaje": "Avance 1.5% y sin nuevo devengado desde el 01/12/2026.",
       "saldo_por_devengar": 13995708
     }
   ]
