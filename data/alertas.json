@@ -1,50 +1,43 @@
 {
   "version": 1,
-  "fecha_consulta_mef": "2026-12-31",
-  "avance_pliego_pct": 89.8,
+  "fecha_consulta_mef": "2027-01-01",
+  "avance_pliego_pct": 91.7,
   "ranking_gores": {
     "actual": {
-      "fecha": "2026-12-31",
-      "puesto": 14,
+      "fecha": "2027-01-01",
+      "puesto": 12,
       "total": 26,
-      "avance_pct": 89.8
+      "avance_pct": 91.7
     },
     "anterior": {
-      "fecha": "2026-12-01",
+      "fecha": "2026-12-02",
       "puesto": 19,
       "total": 26,
-      "avance_pct": 71.0
+      "avance_pct": 71.1
     }
   },
-  "total": 4,
+  "total": 3,
   "altas": 0,
   "alertas": [
     {
       "regla": "A1",
       "nivel": "media",
       "ambito": "100-856 REGION LAMBAYEQUE-AGRICULTURA",
-      "mensaje": "Avance 83.7%, 6.1 puntos por debajo del Pliego (89.8%).",
-      "saldo_por_devengar": 7475110
+      "mensaje": "Avance 84.0%, 7.7 puntos por debajo del Pliego (91.7%).",
+      "saldo_por_devengar": 7335393
     },
     {
       "regla": "A2",
       "nivel": "media",
       "ambito": "200-857 REGION LAMBAYEQUE-TRANSPORTES",
-      "mensaje": "Sin nuevo devengado desde el 24/12/2026; quedan S/ 83,558 por devengar.",
+      "mensaje": "Sin nuevo devengado desde el 25/12/2026; quedan S/ 83,558 por devengar.",
       "saldo_por_devengar": 83558
-    },
-    {
-      "regla": "A2",
-      "nivel": "media",
-      "ambito": "401-1001 REGION LAMBAYEQUE-HOSPITAL REGIONAL DOCENTE LAS MERCEDES- CHICLAYO",
-      "mensaje": "Sin nuevo devengado desde el 24/12/2026; quedan S/ 39,584 por devengar.",
-      "saldo_por_devengar": 39584
     },
     {
       "regla": "A5",
       "nivel": "media",
       "ambito": "2664837 MEJORAMIENTO Y AMPLIACION DE LOS SERVICIOS TURISTICOS PUBLICOS EN RECURSOS TURISTICOS EN EL MALECON TURISTICO SANTA ROSA DISTRITO DE SANTA ROSA DE LA PROVINCIA DE CHICLAYO DEL DEPARTAMENTO DE LAMBAYEQUE",
-      "mensaje": "Avance 1.5% y sin nuevo devengado desde el 01/12/2026.",
+      "mensaje": "Avance 1.5% y sin nuevo devengado desde el 02/12/2026.",
       "saldo_por_devengar": 13995708
     }
   ]

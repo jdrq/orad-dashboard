@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "actualizado": "2026-12-31T07:09:11-05:00",
-  "fecha_consulta_mef": "2026-12-31",
+  "actualizado": "2027-01-01T07:09:35-05:00",
+  "fecha_consulta_mef": "2027-01-01",
   "archivos": {
     "esperados": 17,
     "validos": 17
@@ -16,113 +16,18 @@
   },
   "calidad": {
     "revisados": 963,
-    "alertas": 21,
+    "alertas": 0,
     "avisos": 1,
     "detalle": [
       {
-        "id": "C01",
-        "severidad": "alerta",
-        "mensaje": "funciones_pliego.xls · 18: SANEAMIENTO: Compromiso > Certificación"
-      },
-      {
-        "id": "C01",
-        "severidad": "alerta",
-        "mensaje": "funciones_pliego.xls · 22: EDUCACION: Compromiso > Certificación"
-      },
-      {
-        "id": "C01",
-        "severidad": "alerta",
-        "mensaje": "munis_emergencia.xls · 140104-301215: MUNICIPALIDAD DISTRITAL DE ETEN PUERTO: Compromiso > Certificación"
-      },
-      {
-        "id": "C01",
-        "severidad": "alerta",
-        "mensaje": "munis_emergencia.xls · 140115-301226: MUNICIPALIDAD DISTRITAL DE ZAÑA: Compromiso > Certificación"
-      },
-      {
-        "id": "C01",
-        "severidad": "alerta",
-        "mensaje": "munis_emergencia.xls · 140201-301232: MUNICIPALIDAD PROVINCIAL DE FERREÑAFE: Compromiso > Certificación"
-      },
-      {
-        "id": "C01",
-        "severidad": "alerta",
-        "mensaje": "munis_emergencia.xls · 140303-301240: MUNICIPALIDAD DISTRITAL DE ILLIMO: Compromiso > Certificación"
-      },
-      {
-        "id": "C01",
-        "severidad": "alerta",
-        "mensaje": "munis_emergencia.xls · 140309-301246: MUNICIPALIDAD DISTRITAL DE PACORA: Compromiso > Certificación"
-      },
-      {
-        "id": "C01",
-        "severidad": "alerta",
-        "mensaje": "munis_emergencia.xls · 140312-301249: MUNICIPALIDAD DISTRITAL DE TUCUME: Compromiso > Certificación"
-      },
-      {
-        "id": "C01",
-        "severidad": "alerta",
-        "mensaje": "nacional_gores.xls · 444: GOBIERNO REGIONAL DEL DEPARTAMENTO DE AYACUCHO: Compromiso > Certificación"
-      },
-      {
-        "id": "C01",
-        "severidad": "alerta",
-        "mensaje": "nacional_gores.xls · 453: GOBIERNO REGIONAL DEL DEPARTAMENTO DE LORETO: Compromiso > Certificación"
-      },
-      {
-        "id": "C01",
-        "severidad": "alerta",
-        "mensaje": "nacional_gores.xls · 454: GOBIERNO REGIONAL DEL DEPARTAMENTO DE MADRE DE DIO: Compromiso > Certificación"
-      },
-      {
-        "id": "C01",
-        "severidad": "alerta",
-        "mensaje": "nacional_gores.xls · 460: GOBIERNO REGIONAL DEL DEPARTAMENTO DE TACNA: Compromiso > Certificación"
-      },
-      {
-        "id": "C01",
-        "severidad": "alerta",
-        "mensaje": "proyecto_emergencia.xls · 5-21: PERSONAL Y OBLIGACIONES SOCIALES: Compromiso > Certificación"
-      },
-      {
-        "id": "C01",
-        "severidad": "alerta",
-        "mensaje": "proyectos_sede_central.xls · 2334853: CREACION DE LOS SERVICIOS DE EDUCACION INICIAL: Compromiso > Certificación"
-      },
-      {
-        "id": "C01",
-        "severidad": "alerta",
-        "mensaje": "proyectos_sede_central.xls · 2427163: MEJORAMIENTO DEL SERVICIO DE TRANSITABILIDAD V: Compromiso > Certificación"
-      },
-      {
-        "id": "C01",
-        "severidad": "alerta",
-        "mensaje": "proyectos_sede_central.xls · 2539922: MEJORAMIENTO DE LOS SERVICIOS DE AGUA POTABLE : Compromiso > Certificación"
-      },
-      {
-        "id": "C01",
-        "severidad": "alerta",
-        "mensaje": "proyectos_sede_central.xls · 2558508: MEJORAMIENTO DE LOS SERVICIOS DE AGUA POTABLE : Compromiso > Certificación"
-      },
-      {
-        "id": "C01",
-        "severidad": "alerta",
-        "mensaje": "proyectos_sede_central.xls · 2561992: MEJORAMIENTO DEL SERVICIO DE TRANSITABILIDAD V: Compromiso > Certificación"
-      },
-      {
-        "id": "C01",
-        "severidad": "alerta",
-        "mensaje": "proyectos_sede_central.xls · 2722730: CONSTRUCCION DE SUJECION DE LA CABINA AL CABLE: Compromiso > Certificación"
-      },
-      {
-        "id": "C01",
-        "severidad": "alerta",
-        "mensaje": "rubro_sede_central.xls · 00: RECURSOS ORDINARIOS: Compromiso > Certificación"
+        "id": "C09",
+        "severidad": "aviso",
+        "mensaje": "El PIM del Pliego cambió -337,876 desde el 2026-12-31 (S/ 721,731,637 → S/ 721,393,761)."
       }
     ],
     "notas": []
   },
   "origen": "github-actions",
-  "corrida": "68",
-  "commit_datos": "45ca70a"
+  "corrida": "69",
+  "commit_datos": "a780aaa"
 }
